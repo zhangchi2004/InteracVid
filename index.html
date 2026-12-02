@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InteracVid: Building a Real Interactive Audio-Visual Response Dataset from Live-Chat Videos</title>
+<meta name="description" content="InteracVid is the first large-scale open dataset for interactive audio-visual response generation: 454K context-query-response triplets curated from 59K live-chat livestreams, where every response is real footage.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="InteracVid: Building a Real Interactive Audio-Visual Response Dataset from Live-Chat Videos">
+<meta property="og:description" content="454K context-query-response triplets from 59K livestreams. Every response is real audio-visual footage; only the query is ever reconstructed.">
+<meta property="og:image" content="https://zhangchi2004.github.io/InteracVid/static/figures/teaser.jpg">
+<meta property="og:url" content="https://zhangchi2004.github.io/InteracVid/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c3aed'/%3E%3Cpath d='M12 9v14l11-7z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/style.css?v=20261202-authors">
+<link rel="canonical" href="https://zhangchi2004.github.io/InteracVid/">
+</head>
+<body>
+
+<a class="sr" href="#overview">Skip to content</a>
+
+<nav class="nav">
+  <div class="wrap nav__inner">
+    <a class="nav__brand" href="#top">Interac<span>Vid</span></a>
+    <div class="nav__links">
+      <a href="#overview">Overview</a>
+      <a href="#samples">Samples</a>
+      <a href="#generation">Generation</a>
+      <a href="#counterfactual">Counterfactual</a>
+      <a href="#results">Results</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero__inner">
+    <span class="hero__badge"><b>Dataset</b> Interactive audio-visual response generation</span>
+    <h1 class="hero__title">InteracVid: Building a <em>Real Interactive</em> Audio-Visual Response Dataset from Live-Chat Videos</h1>
+    <p class="hero__sub">
+      Audio-video models are trained to render captions. InteracVid instead pairs a query with the
+      real audio-visual response it triggered, at scale, from live-chat livestreams.
+    </p>
+
+    <div class="authors">
+      <span>Chi Zhang<sup>1,2</sup></span>
+      <span>Junjie Huang<sup>1</sup></span>
+      <span>Shi Haoyang<sup>1,3</sup></span>
+      <span>Yueyi Liu<sup>1,4</sup></span>
+      <span>Zhaokun Yan<sup>1</sup></span>
+      <span>Yishu Yin<sup>1</sup></span>
+      <span>Zhaofeng Sun<sup>1</sup></span>
+      <span>Yuhang Wu<sup>1</sup></span>
+      <span>Jinzhao Li<sup>1,2</sup></span>
+      <span>Jiacheng Hua<sup>1</sup></span>
+      <span>Miao Liu<sup>1,†</sup></span>
+    </div>
+    <p class="affil"><span><sup>1</sup>Tsinghua University</span> <span><sup>2</sup>ByteDance</span> <span><sup>3</sup>Fudan University</span> <span><sup>4</sup>Xi&#x27;an Jiaotong University</span></p>
+    <p class="corresp"><sup>†</sup> Corresponding author &middot; imzc.2004@gmail.com &middot; miaoliu@mail.tsinghua.edu.cn</p>
+
+    <div class="hero__links">
+      <a class="btn btn--primary" href="https://arxiv.org/abs/2608.01157">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h3"/></svg>
+        Paper <span class="btn__tag">arXiv</span>
+      </a>
+      <a class="btn btn--violet" href="https://huggingface.co/datasets/Holomorphica/InteracVid-Parquet">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+        Dataset
+      </a>
+      <a class="btn btn--teal" href="https://huggingface.co/Holomorphica/InteracVid_MOVA">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg>
+        Model
+      </a>
+      <a class="btn" href="https://github.com/InteracVid/InteracVid">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-1.94c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5z"/></svg>
+        Code
+      </a>
+      <a class="btn" href="#samples">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72L19 12z"/></svg>
+        Browse the clips
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="section section--tight" id="overview">
+  <div class="wrap">
+    <figure class="figure figure--zoom">
+      <div class="figure__frame">
+        <picture>
+          <source srcset="static/figures/teaser.webp" type="image/webp">
+          <img src="static/figures/teaser.jpg" alt="Overview of InteracVid: preceding audio-visual context, a live-chat query, and the real audio-visual response that follows." width="1800" height="1025">
+        </picture>
+      </div>
+      <figcaption class="figure__caption">
+        <span class="figure__num">Figure 1.</span> Each sample keeps the full interaction structure:
+        preceding audio-visual context, an external live-chat query, and the real response that follows.
+      </figcaption>
+    </figure>
+
+    <div class="stats mt-5">
+      <div class="stat">
+        <div class="stat__num">454<small>K</small></div>
+        <div class="stat__label">context-query-response triplets</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">59<small>K</small></div>
+        <div class="stat__label">unique source livestreams, four content domains</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">979<small>h</small></div>
+        <div class="stat__label">real response footage: 76 h real-query, 903 h reconstructed</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">100</div>
+        <div class="stat__label">held-out genuine live-chat queries, split by channel</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">99.7<small>%</small></div>
+        <div class="stat__label">clips carry speech; 42% carry extra non-speech sound</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="wrap">
+    <div class="section__head narrow">
+      <span class="section__eyebrow">Abstract</span>
+      <h2 class="section__title">Learning to <em>respond</em>, not to describe</h2>
+    </div>
+    <div class="narrow prose">
+      <p>
+        Recent audio-video models synthesize high-fidelity synchronized content, but the supervision
+        they learn from is <strong>descriptive</strong>: they render captions rather than produce
+        responses <em>caused</em> by an external interaction.
+      </p>
+      <p>
+        <strong>InteracVid</strong> is the first open-source large-scale dataset for that missing
+        supervision. A metadata-aware pipeline extracts over <strong>454K</strong>
+        context-query-response triplets from more than <strong>59K</strong> livestreams. Fine-tuning on
+        it improves both interaction planning and audio-video generation on a held-out benchmark of
+        <strong>100</strong> genuine live-chat queries.
+      </p>
+
+      <div class="callout mt-4">
+        <span class="callout__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        </span>
+        <p>
+          <strong>The response is always real.</strong> Where a livestream preserves time-stamped
+          live-chat, the query is observed; where it does not, a vision-language model reconstructs it.
+          The audio-visual target is real footage in both branches, so the reconstructed subset is
+          synthetic only in its input condition.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="samples">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="section__eyebrow">Dataset samples</span>
+      <h2 class="section__title">Query, spoken response, caption</h2>
+      <p class="section__lead">
+        Twelve per group. Play them with sound on &mdash; the point of this data is the audio.
+      </p>
+    </div>
+
+    <div class="tabs" data-tabs role="tablist" aria-label="Sample groups">
+      <button class="tab" type="button" role="tab" id="tab-real" aria-controls="panel-real" aria-selected="true">
+        Real live-chat <span class="tab__count" data-count="real">12</span>
+      </button>
+      <button class="tab" type="button" role="tab" id="tab-synth" aria-controls="panel-synth" aria-selected="false">
+        Reconstructed query <span class="tab__count" data-count="synth">12</span>
+      </button>
+      <button class="tab" type="button" role="tab" id="tab-nav" aria-controls="panel-nav" aria-selected="false">
+        Camera in motion <span class="tab__count" data-count="nav">12</span>
+      </button>
+    </div>
+
+    <div class="tabpanel" id="panel-real" role="tabpanel" aria-labelledby="tab-real" tabindex="0">
+      <p class="note mt-0" style="margin-bottom:16px">
+        Verbatim live-chat comments with the streamer's spoken reply and the audio-visual caption,
+        from a fixed random sample of 100 clips.
+      </p>
+      <div id="grid-real"></div>
+    </div>
+
+    <div class="tabpanel" id="panel-synth" role="tabpanel" aria-labelledby="tab-synth" tabindex="0" hidden>
+      <p class="note mt-0" style="margin-bottom:16px">
+        Video and speech are real; only the query was written by a model from the local context.
+      </p>
+      <div id="grid-synth"></div>
+    </div>
+
+    <div class="tabpanel" id="panel-nav" role="tabpanel" aria-labelledby="tab-nav" tabindex="0" hidden>
+      <p class="note mt-0" style="margin-bottom:16px">
+        Livestreams are usually shot from a fixed camera, so most of the corpus is stationary. These
+        clips are the 4.3% &mdash; over 19K &mdash; where the camera travels through a physical space:
+        walking tours, kitchen and workshop navigation, handheld outdoor streams. The scenes and
+        viewpoints move with it. Camera motion is released as a per-clip label
+        (<em>navigation-like</em> in the paper), so this subset can be selected or excluded on purpose.
+      </p>
+      <div id="grid-nav"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="generation">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="section__eyebrow">Generation</span>
+      <h2 class="section__title">Ten held-out queries, three responses each</h2>
+      <p class="section__lead">
+        Left to right: the streamer's real reaction, the off-the-shelf co-generator, and the same
+        backbone fine-tuned on InteracVid. Each generated response is eight seconds, conditioned on a
+        single context frame.
+      </p>
+    </div>
+    <div id="cmp-gen"></div>
+  </div>
+</section>
+
+<section class="section" id="counterfactual">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="section__eyebrow">Counterfactual samples</span>
+      <h2 class="section__title">Answering the query, not just the room</h2>
+      <p class="section__lead">
+        The query is replaced while the visual context is held fixed. A model that ignored the query
+        would keep producing the original reaction; relevance scored against the substituted query
+        instead holds at 3.98 against 4.03.
+      </p>
+    </div>
+    <div id="cmp-cf"></div>
+  </div>
+</section>
+
+<section class="section section--alt" id="results">
+  <div class="wrap">
+    <div class="section__head">
+      <span class="section__eyebrow">Results</span>
+      <h2 class="section__title">Key tables</h2>
+      <p class="section__lead">
+        Responses are generated in two stages, so the planner and the generator can be fine-tuned
+        separately and each contribution attributed. MOVA is the generator throughout; semantic scores
+        are 1&ndash;5 ratings from a fixed VLM judge on 100 held-out genuine queries.
+      </p>
+    </div>
+
+    <figure class="eq">
+      <span class="eq__math">p(Y | C, Q) &nbsp;&asymp;&nbsp;</span>
+      <span class="eq__term">
+        <span class="eq__math">p(Y | T, C)</span>
+        <span class="eq__tag eq__tag--gen">AV co-generator</span>
+      </span>
+      <span class="eq__op">&middot;</span>
+      <span class="eq__term">
+        <span class="eq__math">p(T | C, Q)</span>
+        <span class="eq__tag eq__tag--plan">Interaction planner</span>
+      </span>
+    </figure>
+
+    <div class="tablewrap mt-5">
+      <table class="t">
+        <caption>
+          <b>Table 1. Semantic evaluation of the two-stage pipeline on the genuine-query held-out set.</b>
+          Planner and generator are fine-tuned separately, isolating each stage. Values after &plusmn;
+          are standard errors of the mean; OVRL is the mean of the three dimensions.
+        </caption>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>Plan. ft.</th>
+            <th>Gen. ft.</th>
+            <th class="sep">Relev. &uarr;</th>
+            <th>Approp. &uarr;</th>
+            <th>Expr. &uarr;</th>
+            <th>OVRL &uarr;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="grouprow"><td colspan="7">(a) Benefits of fine-tuning the AV co-generator</td></tr>
+          <tr>
+            <td rowspan="2">Oracle (GT)</td>
+            <td>&mdash;</td><td class="xmark">&#10007;</td>
+            <td class="sep">4.89 &plusmn; 0.20</td><td class="b">4.61 &plusmn; 0.18</td><td>3.15 &plusmn; 0.10</td><td>4.22</td>
+          </tr>
+          <tr>
+            <td>&mdash;</td><td class="mark">&#10003;</td>
+            <td class="sep b">4.97 &plusmn; 0.15</td><td>4.54 &plusmn; 0.19</td><td class="b">3.41 &plusmn; 0.09</td><td class="b">4.31</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+0.08</td><td class="down">&minus;0.07</td><td class="up">+0.26</td><td class="up">+0.09</td>
+          </tr>
+
+          <tr>
+            <td rowspan="2">Qwen3.5-9B</td>
+            <td class="xmark">&#10007;</td><td class="xmark">&#10007;</td>
+            <td class="sep">1.85 &plusmn; 0.19</td><td>1.65 &plusmn; 0.17</td><td>1.73 &plusmn; 0.09</td><td>1.74</td>
+          </tr>
+          <tr>
+            <td class="xmark">&#10007;</td><td class="mark">&#10003;</td>
+            <td class="sep b">3.60 &plusmn; 0.16</td><td class="b">2.99 &plusmn; 0.19</td><td class="b">2.88 &plusmn; 0.09</td><td class="b">3.16</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+1.75</td><td class="up">+1.34</td><td class="up">+1.15</td><td class="up">+1.41</td>
+          </tr>
+
+          <tr>
+            <td rowspan="2">InternVL3.5-8B</td>
+            <td class="xmark">&#10007;</td><td class="xmark">&#10007;</td>
+            <td class="sep">1.79 &plusmn; 0.18</td><td>1.43 &plusmn; 0.18</td><td>1.56 &plusmn; 0.09</td><td>1.59</td>
+          </tr>
+          <tr>
+            <td class="xmark">&#10007;</td><td class="mark">&#10003;</td>
+            <td class="sep b">3.60 &plusmn; 0.17</td><td class="b">3.24 &plusmn; 0.18</td><td class="b">2.79 &plusmn; 0.09</td><td class="b">3.21</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+1.81</td><td class="up">+1.81</td><td class="up">+1.23</td><td class="up">+1.62</td>
+          </tr>
+
+          <tr>
+            <td rowspan="2">Qwen3-VL-8B</td>
+            <td class="xmark">&#10007;</td><td class="xmark">&#10007;</td>
+            <td class="sep">1.93 &plusmn; 0.11</td><td>1.57 &plusmn; 0.10</td><td>1.68 &plusmn; 0.08</td><td>1.73</td>
+          </tr>
+          <tr>
+            <td class="xmark">&#10007;</td><td class="mark">&#10003;</td>
+            <td class="sep b">2.96 &plusmn; 0.16</td><td class="b">2.50 &plusmn; 0.15</td><td class="b">2.25 &plusmn; 0.10</td><td class="b">2.57</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+1.03</td><td class="up">+0.93</td><td class="up">+0.57</td><td class="up">+0.84</td>
+          </tr>
+
+          <tr class="grouprow"><td colspan="7">(b) Benefits of fine-tuning the interaction planner</td></tr>
+          <tr>
+            <td rowspan="2">Qwen3.5-9B</td>
+            <td class="xmark">&#10007;</td><td class="mark">&#10003;</td>
+            <td class="sep">3.60 &plusmn; 0.16</td><td>2.99 &plusmn; 0.19</td><td>2.88 &plusmn; 0.09</td><td>3.16</td>
+          </tr>
+          <tr>
+            <td class="mark">&#10003;</td><td class="mark">&#10003;</td>
+            <td class="sep b">3.91 &plusmn; 0.16</td><td class="b">3.63 &plusmn; 0.19</td><td class="b">3.25 &plusmn; 0.09</td><td class="b">3.60</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ plan. ft.)</td>
+            <td class="sep up">+0.31</td><td class="up">+0.64</td><td class="up">+0.37</td><td class="up">+0.44</td>
+          </tr>
+
+          <tr>
+            <td rowspan="2">InternVL3.5-8B</td>
+            <td class="xmark">&#10007;</td><td class="mark">&#10003;</td>
+            <td class="sep">3.60 &plusmn; 0.17</td><td>3.24 &plusmn; 0.18</td><td>2.79 &plusmn; 0.09</td><td>3.21</td>
+          </tr>
+          <tr>
+            <td class="mark">&#10003;</td><td class="mark">&#10003;</td>
+            <td class="sep b">3.89 &plusmn; 0.10</td><td class="b">3.36 &plusmn; 0.16</td><td class="b">2.89 &plusmn; 0.09</td><td class="b">3.38</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ plan. ft.)</td>
+            <td class="sep up">+0.29</td><td class="up">+0.12</td><td class="up">+0.10</td><td class="up">+0.17</td>
+          </tr>
+
+          <tr>
+            <td rowspan="2">Qwen3-VL-8B</td>
+            <td class="xmark">&#10007;</td><td class="mark">&#10003;</td>
+            <td class="sep">2.96 &plusmn; 0.16</td><td>2.50 &plusmn; 0.15</td><td>2.25 &plusmn; 0.10</td><td>2.57</td>
+          </tr>
+          <tr>
+            <td class="mark">&#10003;</td><td class="mark">&#10003;</td>
+            <td class="sep b">3.39 &plusmn; 0.13</td><td class="b">3.14 &plusmn; 0.13</td><td class="b">2.71 &plusmn; 0.10</td><td class="b">3.08</td>
+          </tr>
+          <tr class="delta">
+            <td colspan="3">&Delta; (+ plan. ft.)</td>
+            <td class="sep up">+0.43</td><td class="up">+0.64</td><td class="up">+0.46</td><td class="up">+0.51</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="prose mt-3" style="max-width:82ch">
+      Fine-tuning the generator on InteracVid is the dominant effect, worth +1.41 to +1.62 OVRL across
+      planners. Tuning the planner adds a consistent but smaller +0.17 to +0.51. Oracle captions still
+      beat the best learned planner by 0.71 OVRL, so planning a plausible response, not rendering one,
+      is the bottleneck.
+    </p>
+
+    <div class="tablewrap">
+      <table class="t">
+        <caption>
+          <b>Table 2. Human evaluation of generated interactive responses.</b> Ten raters each scored ten
+          sampled videos across eight configurations, blind to which produced which. All values are human
+          means. <b>Bold</b> marks the best configuration per backbone.
+        </caption>
+        <thead>
+          <tr>
+            <th>Planner + generator</th>
+            <th class="sep">Relev. &uarr;</th>
+            <th>Approp. &uarr;</th>
+            <th>Expr. &uarr;</th>
+            <th class="sep">Video &uarr;</th>
+            <th>Audio &uarr;</th>
+            <th class="sep">OVRL &uarr;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Oracle (GT) + MOVA <em>(pt.)</em></td>
+            <td class="sep">4.33</td><td>3.89</td><td>3.72</td>
+            <td class="sep">3.17</td><td>3.61</td><td class="sep">3.98</td>
+          </tr>
+          <tr class="best">
+            <td>Oracle (GT) + MOVA <em>(ft.)</em></td>
+            <td class="sep b">4.41</td><td class="b">3.98</td><td class="b">3.96</td>
+            <td class="sep b">4.00</td><td class="b">3.98</td><td class="sep b">4.12</td>
+          </tr>
+          <tr class="delta">
+            <td>&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+0.08</td><td class="up">+0.09</td><td class="up">+0.24</td>
+            <td class="sep up">+0.83</td><td class="up">+0.37</td><td class="sep up">+0.14</td>
+          </tr>
+
+          <tr>
+            <td>Qwen3.5 <em>(pt.)</em> + MOVA <em>(pt.)</em></td>
+            <td class="sep">2.62</td><td>1.92</td><td>2.22</td>
+            <td class="sep">1.93</td><td>2.48</td><td class="sep">2.25</td>
+          </tr>
+          <tr>
+            <td>Qwen3.5 <em>(pt.)</em> + MOVA <em>(ft.)</em></td>
+            <td class="sep">3.55</td><td>3.14</td><td>3.17</td>
+            <td class="sep">3.53</td><td>3.79</td><td class="sep">3.29</td>
+          </tr>
+          <tr class="best">
+            <td>Qwen3.5 <em>(ft.)</em> + MOVA <em>(ft.)</em></td>
+            <td class="sep b">4.00</td><td class="b">3.59</td><td class="b">3.63</td>
+            <td class="sep b">3.81</td><td class="b">3.96</td><td class="sep b">3.74</td>
+          </tr>
+          <tr class="delta">
+            <td>&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+0.93</td><td class="up">+1.22</td><td class="up">+0.95</td>
+            <td class="sep up">+1.60</td><td class="up">+1.31</td><td class="sep up">+1.04</td>
+          </tr>
+          <tr class="delta">
+            <td>&Delta; (+ plan. ft.)</td>
+            <td class="sep up">+0.45</td><td class="up">+0.45</td><td class="up">+0.46</td>
+            <td class="sep up">+0.28</td><td class="up">+0.17</td><td class="sep up">+0.45</td>
+          </tr>
+
+          <tr>
+            <td>InternVL3.5 <em>(pt.)</em> + MOVA <em>(pt.)</em></td>
+            <td class="sep">2.04</td><td>1.63</td><td>1.48</td>
+            <td class="sep">1.37</td><td>1.81</td><td class="sep">1.72</td>
+          </tr>
+          <tr>
+            <td>InternVL3.5 <em>(pt.)</em> + MOVA <em>(ft.)</em></td>
+            <td class="sep">3.86</td><td>3.08</td><td>3.26</td>
+            <td class="sep b">3.86</td><td class="b">3.84</td><td class="sep">3.40</td>
+          </tr>
+          <tr class="best">
+            <td>InternVL3.5 <em>(ft.)</em> + MOVA <em>(ft.)</em></td>
+            <td class="sep b">3.96</td><td class="b">3.48</td><td class="b">3.63</td>
+            <td class="sep">3.63</td><td>3.78</td><td class="sep b">3.69</td>
+          </tr>
+          <tr class="delta">
+            <td>&Delta; (+ gen. ft.)</td>
+            <td class="sep up">+1.82</td><td class="up">+1.45</td><td class="up">+1.78</td>
+            <td class="sep up">+2.49</td><td class="up">+2.03</td><td class="sep up">+1.68</td>
+          </tr>
+          <tr class="delta">
+            <td>&Delta; (+ plan. ft.)</td>
+            <td class="sep up">+0.10</td><td class="up">+0.40</td><td class="up">+0.37</td>
+            <td class="sep down">&minus;0.23</td><td class="down">&minus;0.06</td><td class="sep up">+0.29</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="prose mt-3" style="max-width:82ch">
+      Ten raters, blind to configuration, reproduce that structure: generator tuning is again dominant
+      (+1.68 and +1.04 OVRL), planner tuning again smaller (+0.29 and +0.45). Configuration-level
+      agreement with the automatic judge is Pearson <em>r</em> = 0.947&ndash;0.979 per dimension, and
+      every contrast agrees in sign.
+    </p>
+
+    <div class="tablewrap">
+      <table class="t">
+        <caption>
+          <b>Table 4. Quantitative evaluation of the audio-visual co-generator.</b> Block (b) is the main
+          comparison, same backbone before and after fine-tuning; <b>bold</b> marks the better of the two.
+          Block (a) groups generators used without fine-tuning; its last two rows are one model
+          conditioned on the first frame alone or additionally on preceding audio and video, where
+          <u>underline</u> marks the better of the pair.
+        </caption>
+        <thead>
+          <tr>
+            <th rowspan="2">Method</th>
+            <th colspan="5" class="sep">Video quality</th>
+            <th colspan="4" class="sep">Audio quality</th>
+            <th colspan="3" class="sep">A&ndash;V sync.</th>
+          </tr>
+          <tr>
+            <th class="sep">ID &uarr;</th><th>SC &uarr;</th><th>BC &uarr;</th><th>MS &darr;</th><th>TF &darr;</th>
+            <th class="sep">CE &uarr;</th><th>CU &uarr;</th><th>PQ &uarr;</th><th>CER &darr;</th>
+            <th class="sep">LC &uarr;</th><th>LD &darr;</th><th>AVA &uarr;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="grouprow"><td colspan="13">(a) Zero-shot generators: no task-specific fine-tuning</td></tr>
+          <tr>
+            <td>OVI</td>
+            <td class="sep">0.905</td><td>0.971</td><td>0.969</td><td>0.008</td><td>0.011</td>
+            <td class="sep">5.112</td><td>5.576</td><td>6.002</td><td>0.251</td>
+            <td class="sep">1.984</td><td>8.483</td><td>0.240</td>
+          </tr>
+          <tr>
+            <td>UniAVGen</td>
+            <td class="sep">0.914</td><td>0.971</td><td>0.973</td><td>0.013</td><td>0.016</td>
+            <td class="sep">5.242</td><td>5.811</td><td>6.518</td><td>0.694</td>
+            <td class="sep">1.403</td><td>9.868</td><td>0.316</td>
+          </tr>
+          <tr>
+            <td>UniVerse-1</td>
+            <td class="sep">0.911</td><td>0.986</td><td>0.976</td><td>0.004</td><td>0.005</td>
+            <td class="sep">3.413</td><td>4.352</td><td>4.879</td><td>0.596</td>
+            <td class="sep">0.354</td><td>10.69</td><td>0.304</td>
+          </tr>
+          <tr>
+            <td>LTX-2.3 <em>(first frame)</em></td>
+            <td class="sep"><u>0.888</u></td><td>0.969</td><td><u>0.961</u></td><td><u>0.011</u></td><td><u>0.015</u></td>
+            <td class="sep">5.177</td><td>6.126</td><td>6.841</td><td>0.485</td>
+            <td class="sep"><u>2.066</u></td><td>8.308</td><td><u>0.218</u></td>
+          </tr>
+          <tr>
+            <td>LTX-2.3 <em>(+ preceding A/V)</em></td>
+            <td class="sep">0.882</td><td><u>0.972</u></td><td>0.960</td><td><u>0.011</u></td><td><u>0.015</u></td>
+            <td class="sep"><u>5.665</u></td><td><u>6.463</u></td><td><u>7.126</u></td><td><u>0.452</u></td>
+            <td class="sep">2.056</td><td><u>7.466</u></td><td>0.181</td>
+          </tr>
+          <tr class="grouprow"><td colspan="13">(b) Main comparison: same backbone, oracle caption</td></tr>
+          <tr>
+            <td>MOVA <em>(pt.)</em></td>
+            <td class="sep">0.868</td><td>0.950</td><td>0.949</td><td>0.023</td><td>0.029</td>
+            <td class="sep">5.217</td><td>5.823</td><td>6.273</td><td>0.193</td>
+            <td class="sep">1.456</td><td>10.06</td><td>0.248</td>
+          </tr>
+          <tr class="best">
+            <td><strong>Ours</strong> <em>(ft.)</em></td>
+            <td class="sep b">0.881</td><td class="b">0.962</td><td class="b">0.960</td><td class="b">0.014</td><td class="b">0.019</td>
+            <td class="sep b">5.392</td><td class="b">6.154</td><td class="b">6.625</td><td class="b">0.179</td>
+            <td class="sep b">1.519</td><td class="b">9.651</td><td class="b">0.288</td>
+          </tr>
+          <tr class="delta">
+            <td>&Delta; %</td>
+            <td class="sep up">+1.5%</td><td class="up">+1.3%</td><td class="up">+1.2%</td><td class="up">+39.2%</td><td class="up">+34.7%</td>
+            <td class="sep up">+3.4%</td><td class="up">+5.7%</td><td class="up">+5.6%</td><td class="up">+7.1%</td>
+            <td class="sep up">+4.3%</td><td class="up">+4.1%</td><td class="up">+16.3%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note mt-2">
+      ID: identity score. SC / BC / MS / TF: subject consistency, background consistency, motion
+      smoothness, temporal flickering. CE / CU / PQ: content enjoyment, content usefulness, production
+      quality. CER: character error rate over generated speech. LC / LD: lip-sync confidence and
+      distance. AVA: AV-Align. Arrows follow the paper's convention.
+    </p>
+
+    <p class="prose mt-3" style="max-width:82ch">
+      Fine-tuning also improves every low-level metric over the pretrained initialization, so the audio
+      and video targets carry the fidelity and synchronization needed to train on. All rows are
+      conditioned on oracle captions, which isolates generator adaptation from planning.
+    </p>
+
+  </div>
+</section>
+
+<section class="section section--tight section--alt" id="bibtex">
+  <div class="wrap narrow">
+    <div class="section__head">
+      <span class="section__eyebrow">Citation</span>
+      <h2 class="section__title">BibTeX</h2>
+    </div>
+    <div class="bib">
+      <button class="copy" type="button" data-copy="bib">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        Copy
+      </button>
+      <pre id="bib"><span class="k">@article</span>{interacvid2026,
+  <span class="f">title</span>   = <span class="s">{InteracVid: Building a Real Interactive Audio-Visual Response
+             Dataset from Live-Chat Videos}</span>,
+  <span class="f">author</span>  = <span class="s">{Zhang, Chi and Huang, Junjie and Shi, Haoyang and Liu, Yueyi
+             and Yan, Zhaokun and Yin, Yishu and Sun, Zhaofeng and Wu, Yuhang
+             and Li, Jinzhao and Hua, Jiacheng and Liu, Miao}</span>,
+  <span class="f">year</span>    = <span class="s">{2026}</span>,
+  <span class="f">eprint</span>  = <span class="s">{2608.01157}</span>,
+  <span class="f">archivePrefix</span> = <span class="s">{arXiv}</span>,
+  <span class="f">primaryClass</span> = <span class="s">{cs.CV}</span>,
+  <span class="f">url</span>     = <span class="s">{https://arxiv.org/abs/2608.01157}</span>
+}</pre>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div>
+      <strong>InteracVid</strong> &middot; Tsinghua University<br>
+      Every response clip here is real livestream footage, released for research use.
+    </div>
+    <div>
+      <a href="https://arxiv.org/abs/2608.01157">Paper</a> &middot;
+      <a href="https://huggingface.co/datasets/Holomorphica/InteracVid-Parquet">Dataset</a> &middot;
+      <a href="https://huggingface.co/Holomorphica/InteracVid_MOVA">Model</a> &middot;
+      <a href="https://github.com/InteracVid/InteracVid">Code</a>
+    </div>
+  </div>
+</footer>
+
+<script src="data/samples.js?v=7db97de7f9"></script>
+<script src="static/js/main.js?v=1cb3e21da6"></script>
+</body>
+</html>

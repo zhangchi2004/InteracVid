@@ -1,0 +1,2299 @@
+{
+ "real": [
+  {
+   "id": "real001",
+   "query": "Grover : The Board Game?",
+   "response": "Who got it? So this is legions. A card game from Abyss. Universethis makes me happy the Abyss universe, so this is like.",
+   "caption": "A person handles the 'Legions' card game box (from Abyss Universe), with an inset of two men at a table. The speaker says, [Who got it? So this is legions. A card game from Abyss. Universethis makes me happy the Abyss universe, so this is like.]",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "lPG8WrvdPRg",
+   "n": 1,
+   "video": "static/videos/real/real001.mp4",
+   "poster": "static/posters/real/real001.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.0,
+   "bytes": 197866
+  },
+  {
+   "id": "real003",
+   "query": "Yep that's it. Good for you not having to deal with UVs in depth.",
+   "response": "As an STL, usually I'm sorry, I'm. I think I'm misunderstanding.",
+   "caption": "A ZBrush 3D modeling workspace displays a cross - shaped block. A person in an orange shirt (in a webcam feed, bottom left) speaks: [As an STL, usually I'm sorry, I'm. I think I'm misunderstanding.]",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "_Ku-MwXX980",
+   "n": 3,
+   "video": "static/videos/real/real003.mp4",
+   "poster": "static/posters/real/real003.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.34,
+   "bytes": 88346
+  },
+  {
+   "id": "real004",
+   "query": "Here but not here just some personal stuff just wanted to say what's up",
+   "response": "Hey Chase over on youtubeherebut herebut not here, just hey, if you're lurking and working.",
+   "caption": "A split - screen video: left shows a Firefox browser with a VCO build document, right is a Twitch stream with a man in a green jacket. He says, [Hey Chase over on youtubeherebut herebut not here, just hey, if you're lurking and working.]",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "8D9o0YXIxls",
+   "n": 4,
+   "video": "static/videos/real/real004.mp4",
+   "poster": "static/posters/real/real004.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 15.62,
+   "bytes": 482259
+  },
+  {
+   "id": "real005",
+   "query": "claim O",
+   "response": "Some scritchy scratches on her fifteen dollars going in P. who got the o first double drummer.",
+   "caption": "In a comic book store, a bearded man (Cowabunga Steve) handles a comic and says, [Some scritchy scratches on her fifteen dollars going in P. who got the o first double drummer.]",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "video_id": "caD6lBrDHSA",
+   "n": 5,
+   "video": "static/videos/real/real005.mp4",
+   "poster": "static/posters/real/real005.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 12.54,
+   "bytes": 457926
+  },
+  {
+   "id": "real007",
+   "query": "Rage Meter",
+   "response": "Wellwe lost have to teach the nurses. A new computer program Rage meter is like.",
+   "caption": "A streamer (in an Overwatch beanie, headphones) reacts to an in - game 'DEFEAT' in Overwatch, then views a post - match hero lineup. The streamer says, [Wellwe lost have to teach the nurses. A new computer program Rage meter is like.]",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "Fd4nqxa1-6Q",
+   "n": 7,
+   "video": "static/videos/real/real007.mp4",
+   "poster": "static/posters/real/real007.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 14.46,
+   "bytes": 951938
+  },
+  {
+   "id": "real036",
+   "query": "PF, i bet you can! I also came from a totaly different music genre",
+   "response": "Do you think I can go to rockabilly? Why not? I mean, I.",
+   "caption": "A man in a blue knit sweater sits before a wooden-paneled background with a microphone, responding to a question with [Do you think I can go to rockabilly? Why not? I mean, I.]",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "video_id": "r0BUKiQG8WA",
+   "n": 36,
+   "video": "static/videos/real/real036.mp4",
+   "poster": "static/posters/real/real036.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 4.92,
+   "bytes": 124677
+  },
+  {
+   "id": "real047",
+   "query": "that book is stunning...",
+   "response": "This is really cool. Everything about this aesthetic is on point. My goodness. Oh, I love that all right. Let's hope that the Square.",
+   "caption": "A man in a cluttered, well - lit workspace (filled with stationery, wall art, and shelves) holds a blue notebook with a floral design. He wears a white cap with a red 'OCEANS CALLING' patch and a brown shirt, saying [This is really cool. Everything about this aesthetic is on point. My goodness. Oh, I love that all right. Let's hope that the Square.]",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "video_id": "VkWVCDgEhBk",
+   "n": 47,
+   "video": "static/videos/real/real047.mp4",
+   "poster": "static/posters/real/real047.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.46,
+   "bytes": 392741
+  },
+  {
+   "id": "real096",
+   "query": "Light blue",
+   "response": "Topic of conversation. My favorite color is baby bluebut. Why are we so?",
+   "caption": "In a kitchen with green cabinets and granite countertops, a woman in a striped apron and glasses prepares peeled potatoes. She speaks, [Topic of conversation. My favorite color is baby bluebut. Why are we so?]",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "video_id": "KRamr_vTXn0",
+   "n": 96,
+   "video": "static/videos/real/real096.mp4",
+   "poster": "static/posters/real/real096.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.67,
+   "bytes": 256307
+  },
+  {
+   "id": "real012",
+   "query": "Hey ROT and panel @AppleMartiniNYC @Saturn V @SpinnerRackRick @Alice Freeman",
+   "response": "And like I said, Hello to miss Hailey, very coolyeah, you would have picked all right, you would have picked the.",
+   "caption": "A video call scene: A man in a purple shirt, black beanie, and glasses speaks from a cluttered collectibles-filled room. Three other participants (bearded man in 94 jersey, a man in a patterned shirt, an older man) appear in smaller windows. He says, [And like I said, Hello to miss Hailey, very coolyeah, you would have picked all right, you would have picked the.]",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "video_id": "_rIGwDEQknU",
+   "n": 12,
+   "video": "static/videos/real/real012.mp4",
+   "poster": "static/posters/real/real012.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.83,
+   "bytes": 231322
+  },
+  {
+   "id": "real013",
+   "query": "SLEEP.",
+   "response": "Sleep Play minecraft Study. I have some stuff to work on.",
+   "caption": "A VTuber with pink hair (white streaks), a green headband, and a white outfit stands in a sunlit, cozy kitchen (white cabinets, blue fridge, plants). She holds a mug, speaking: [Sleep Play minecraft Study. I have some stuff to work on.]",
+   "humans": 0,
+   "grounding": "THEMATIC",
+   "video_id": "Rc0tqcyy3LY",
+   "n": 13,
+   "video": "static/videos/real/real013.mp4",
+   "poster": "static/posters/real/real013.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.58,
+   "bytes": 524175
+  },
+  {
+   "id": "real014",
+   "query": "Have you ever met subscribers in teal life?",
+   "response": "Yeah, have you ever met subscribers in real life? Yesa Bunch of.",
+   "caption": "A person with gray braids and glasses speaks in a turquoise-walled bedroom, saying, [Yeah, have you ever met subscribers in real life? Yesa Bunch of.]",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "video_id": "8dd9AQDUJyo",
+   "n": 14,
+   "video": "static/videos/real/real014.mp4",
+   "poster": "static/posters/real/real014.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 7.12,
+   "bytes": 180297
+  },
+  {
+   "id": "real018",
+   "query": "That was good targeting",
+   "response": "I don't do a single thing. Honestly.You'll need a top notch team to win this. One,You reminded me of what I should be. Doingmy mind is sharper.",
+   "caption": "A streamer (man with a headset, in a room with posters) plays a game, showing a round complete (score 0–2) then hero selection (Psylocke). He speaks: [I don't do a single thing. Honestly.You'll need a top notch team to win this. One,You reminded me of what I should be. Doingmy mind is sharper.]",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "0OtyPY1wIrk",
+   "n": 18,
+   "video": "static/videos/real/real018.mp4",
+   "poster": "static/posters/real/real018.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.25,
+   "bytes": 411513
+  },
+  {
+   "id": "real020",
+   "query": "Get into the hands of the people that will love and appreciate it. I think that’s wonderful. It won’t just sit in a closet.",
+   "response": "It, I'm glad you think that's wonderful because you know, it's just jewelry sitting in a little box and.",
+   "caption": "A man in a dark hoodie and cap, holding a white mug, gestures with his right hand while speaking: [It, I'm glad you think that's wonderful because you know, it's just jewelry sitting in a little box and.]",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "video_id": "ipRFus_nmSQ",
+   "n": 20,
+   "video": "static/videos/real/real020.mp4",
+   "poster": "static/posters/real/real020.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.04,
+   "bytes": 197157
+  },
+  {
+   "id": "real022",
+   "query": "Holidaying on the taxpayer's money Mike",
+   "response": "And then none of them speak english right? The judge, who said it was all rightsaid. He acknowledges that there may be some cost to the statei'm sorrybut. Are they trying?",
+   "caption": "A man in a dark suit sits at a studio desk with a 'PLANK OF THE WEEK' sign, discussing a judge and language issues, [And then none of them speak english right? The judge, who said it was all rightsaid. He acknowledges that there may be some cost to the statei'm sorrybut. Are they trying?]",
+   "humans": 3,
+   "grounding": "UNRELATED",
+   "video_id": "QNzQOu7rP94",
+   "n": 22,
+   "video": "static/videos/real/real022.mp4",
+   "poster": "static/posters/real/real022.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 7.3,
+   "bytes": 293760
+  },
+  {
+   "id": "real023",
+   "query": "thank you for sharing with us! what are your weekend plans?",
+   "response": "Who just join me? Thank you for joining me. I mean, that's so nice. Oh, my gosh, let's see what else do you want to talk about? I'm.",
+   "caption": "A woman in a red Hello Kitty tank top (over a blue sports bra) holds a Hello Kitty-branded stainless steel bowl with a pink base. She’s surrounded by Hello Kitty plushies and merchandise. She says, [Who just join me? Thank you for joining me. I mean, that's so nice. Oh, my gosh, let's see what else do you want to talk about? I'm.]",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "video_id": "Zin8-1aiAVo",
+   "n": 23,
+   "video": "static/videos/real/real023.mp4",
+   "poster": "static/posters/real/real023.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.08,
+   "bytes": 486871
+  },
+  {
+   "id": "real024",
+   "query": "GOOD HEAVENS! WHAT DID I MISS?",
+   "response": "Worthlessfollow. Just in time we're about to fight nearbeen my room.",
+   "caption": "In a dim, medieval stone chamber, a pale elf in elaborate robes speaks, saying [Worthlessfollow. Just in time we're about to fight nearbeen my room.]",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "LUjpMJiI6vE",
+   "n": 24,
+   "video": "static/videos/real/real024.mp4",
+   "poster": "static/posters/real/real024.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 5.87,
+   "bytes": 259786
+  },
+  {
+   "id": "real002",
+   "query": "josh from thru my lens did agreat video of bright angel trail",
+   "response": "",
+   "caption": "The video is a static medium shot of a man in an orange shirt, glasses, and a black watch, seated in a room with red walls adorned with a musical note/keyboard design, a “TIKI BAR” sign, an American flag, a lit globe, and multiple guitars (acoustic and one with blue lighting) in the background; a “FREE IN MY RV” poster with a desert/RV scene is left of him. The top frame displays “RV CHAT LIVE - Friday, October 10, 2025” and a timestamp progressing from 6:13:16 PM to 6:13:20 PM. Initially, a chat message from “Edna Krueger, aka, artistic travel” appears: [Stayed inside the Grand Canyon two years ago. My window looked out right there onto the canyon!! Beautiful!!! Awesome experience!], as the man rests his chin on his hands (likely speaking/reacting). By 6:13:20 PM, the chat updates to “Brenda Carrillo” saying [¡Saludos desde Tampa!], with the man’s posture shifting (hands moving from his chin). The room’s lighting mixes blue/warm tones, with a shallow depth of field blurring the background to focus on the man and chat. The camera remains fixed, capturing the live stream’s interactive chat and the man’s engagement.",
+   "humans": 1,
+   "grounding": "THEMATIC",
+   "video_id": "Go7PqIyGoQE",
+   "n": 2,
+   "video": "static/videos/real/real002.mp4",
+   "poster": "static/posters/real/real002.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 4.62,
+   "bytes": 117662
+  },
+  {
+   "id": "real006",
+   "query": "I always tell myself if I haven’t worn it in 1-2 years, I let it go",
+   "response": "Customized jacket. I don't know if I should keep this.But, I'm like, maybe I could turn it into something else. A customized.",
+   "caption": "A woman with wavy brown hair (with lighter highlights), wearing a black-and-brown leather jacket over a white t-shirt, sits on a wooden stool indoors (abstract wall art, white door in background) typing on a silver laptop. She says, [Customized jacket. I don't know if I should keep this.But, I'm like, maybe I could turn it into something else. A customized.]",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "video_id": "GWiKRghu9Pw",
+   "n": 6,
+   "video": "static/videos/real/real006.mp4",
+   "poster": "static/posters/real/real006.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 8.29,
+   "bytes": 210307
+  },
+  {
+   "id": "real011",
+   "query": "Good morning",
+   "response": "MORE Stuffit's more clutter. I did go through a binge. Good morning, stuffit's so happy, you're here, I love me some more.",
+   "caption": "A woman with light brown hair, in a blue knit sweater, applies a skincare product with a metal applicator under her eye in a warmly lit room with framed art and a tapestry. She says, [MORE Stuffit's more clutter. I did go through a binge. Good morning, stuffit's so happy, you're here, I love me some more.]",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "video_id": "38EnIOBFwlY",
+   "n": 11,
+   "video": "static/videos/real/real011.mp4",
+   "poster": "static/posters/real/real011.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 8.08,
+   "bytes": 364708
+  },
+  {
+   "id": "real015",
+   "query": "no can't hear him",
+   "response": "",
+   "caption": "The video takes place in a brightly lit commercial pizza kitchen with stainless steel surfaces, a large oven, and a refrigerated door in the background (static medium shot, clear depth of field). In the background (left - center), a bearded man in a blue t - shirt, black cap, and black gloves holds a wooden pizza peel with a pizza, smoothly adjusting the pizza’s position inside the stainless steel oven (deliberate, fluid movements: he extends the peel, then uses his left hand to rotate/reposition the pizza for even cooking). In the foreground (right), another bearded man wears a purple “Skorp Pizza” t - shirt (pink/yellow lettering) and a black cap (worn backwards), standing close to the camera, looking directly at it (subtle head movements, possibly engaging the viewer, with no spoken dialogue [ ]). The kitchen features a counter with ingredients (red sauce, spices, a green bottle, cheese shaker), stacked white plastic bins, and wall - mounted utensil hooks. The atmosphere is professional/functional, focused on pizza preparation. Temporally, the background man first inserts the pizza peel into the oven, then adjusts the pizza’s position (left hand on the pizza, right hand gripping the peel), while the foreground man remains relatively still, highlighting a busy pizza - making workflow.",
+   "humans": 2,
+   "grounding": "UNRELATED",
+   "video_id": "vbt0g4DyxfM",
+   "n": 15,
+   "video": "static/videos/real/real015.mp4",
+   "poster": "static/posters/real/real015.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 1.71,
+   "bytes": 52463
+  },
+  {
+   "id": "real016",
+   "query": "",
+   "response": "",
+   "caption": "The video begins with an extreme close - up, static shot of a person’s left hand (brown skin, short fingernail with a minor mark) holding a brown boiled egg—partially peeled to expose smooth white egg white—over a black surface dotted with brown and white eggshell fragments. The background showcases blurred artificial flowers (pink, white, with green stems), forming a soft, decorative backdrop (shallow depth of field keeps focus on the egg/hands). As the video unfolds, the person’s right hand (matching skin tone) enters the frame, using fingers to gently lift and remove small brown eggshell pieces, revealing more of the white egg. At one point, a metallic tool (likely a tweezer or knife) briefly appears, aiding in the peeling. The action is slow and deliberate: fingers carefully separate the shell from the egg white, with shell fragments piling on the black surface. Lighting is bright and even, highlighting the porous brown eggshell texture and the smooth, matte egg white. No spoken dialogue occurs, ensuring the visual focus stays on the methodical peeling, with the floral background adding an aesthetic contrast to the functional action. The camera remains fixed throughout, emphasizing the tactile, meticulous motion of egg peeling from start to finish.",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "_tIWabcrm7A",
+   "n": 16,
+   "video": "static/videos/real/real016.mp4",
+   "poster": "static/posters/real/real016.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 11.62,
+   "bytes": 433953
+  },
+  {
+   "id": "real017",
+   "query": "heyyy @Angel Beat",
+   "response": "",
+   "caption": "The video is a static split - screen live stream by Dicebreaker, showcasing two individuals engaged in miniature painting. On the top - left (a medium shot with a shallow depth of field, where the background—featuring triangular flags, framed art, and string lights—is blurred), a woman with bright blue hair, red glasses, and a black headset (with a mic) wears a dark blue shirt. She looks downward, focused on her task, and makes subtle hand movements (likely holding a paintbrush or a similar tool) as she works on her miniature. On the bottom - right (a medium shot with a cluttered background of shelves, a ring light, and art supplies), a man with long brown hair, a beard, and a white shirt (wearing a black headset) holds a miniature (identified by the text overlay as a Northumbrian Tin Soldier / Cats and Catacombs miniature) and a fine paintbrush. He moves the brush with precise, slow strokes (painting fine details on the miniature) and then lifts the miniature closer to his face (inspecting his work) with deliberate, careful motions. The text overlay (“Dicebreaker LIVE: Let’s paint miniatures! What are you working on?”) sets a collaborative, interactive tone, suggesting that the hosts (or participants) are discussing their painting projects. The lighting is soft: the woman’s area has warm ambient light, while the man’s workspace uses a ring light for focused illumination. The atmosphere is casual and creative, with both subjects exhibiting concentrated, methodical body language (leaning into their tasks, with minimal extraneous movement) as they engage in the detailed craft of miniature painting. The camera remains fixed throughout, emphasizing the split - screen format to highlight both artists’ processes simultaneously.",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "video_id": "2bv8Xe0xwDY",
+   "n": 17,
+   "video": "static/videos/real/real017.mp4",
+   "poster": "static/posters/real/real017.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.04,
+   "bytes": 234666
+  },
+  {
+   "id": "real019",
+   "query": "2_2 है",
+   "response": "",
+   "caption": "In a static medium shot, with a blurred tiled background featuring blue, white, and yellow diamond - shaped patterns, a woman wearing a green saree with gold floral and geometric motifs (and a broad gold border) showcases two ornate gold bangles studded with diamonds (or cubic zirconia). She holds the bangles in her right hand, revealing their intricate design: square - cut stones, floral clusters of teardrop and round - shaped stones, and sections densely encrusted with diamonds. Her attire includes multiple necklaces (a long one with white and maroon beads and a large gold deity pendant, a shorter gold chain with a Ganesha pendant, and another gold chain), gold jhumka earrings with small colored beads, and rings (a gold ring with a swan - like design, a diamond - studded ring, and a delicate gold ring). Her nails are painted pink with white tips. Throughout the video, she adjusts her grip on the bangles, rotating them to display different angles. Her mouth movements, consistent with speaking, suggest she is explaining the bangles’ design, craftsmanship, or styling suitability for occasions—though the ASR transcript is empty. The camera remains fixed, keeping the focus on the bangles and her upper body, with soft indoor lighting emphasizing the sparkle of the jewelry against the domestic - like tiled backdrop.",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "video_id": "2-xO4diCeys",
+   "n": 19,
+   "video": "static/videos/real/real019.mp4",
+   "poster": "static/posters/real/real019.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 18.0,
+   "bytes": 1344710
+  },
+  {
+   "id": "real021",
+   "query": "thank you",
+   "response": "",
+   "caption": "The video begins with a static close - up shot of a silver necklace adorned with pointed, teardrop - shaped charms (interspersed with small round beads) displayed on a gray, oval - shaped mannequin bust. The bust is placed on a dark, textured wooden table. To the left of the bust, a decorative metal tray holding bracelets and a silver chain is visible, while in the background, a black hexagonal box, other jewelry (including a gold bracelet and a pocket watch), and a small white container with a silver base can be seen (the background is slightly blurred to focus attention on the necklace). Soft lighting highlights the metallic sheen of the necklace. Then, a hand with a ring on the index finger enters the frame from the right, grasps the mannequin bust, and smoothly slides it to the right, revealing the black hexagonal box and more of the table’s surface. The camera remains static throughout, capturing the fluid motion of the bust as it uncovers the previously obscured area, with the background jewelry becoming clearer. No spoken dialogue occurs during the sequence, maintaining a calm and focused atmosphere centered on the jewelry and the action of moving the display.",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "video_id": "zQbQtiXG5j4",
+   "n": 21,
+   "video": "static/videos/real/real021.mp4",
+   "poster": "static/posters/real/real021.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.33,
+   "bytes": 363183
+  }
+ ],
+ "synth": [
+  {
+   "id": "synth001",
+   "query": "Sabina, make a cookbook?",
+   "response": "That goes crazy. Everyone's slamming, Yes, you missing Itoh, my God, okay.",
+   "caption": "In a modern kitchen, three people in red-striped aprons cook: a woman assembles food, two men interact, and a fourth person uses the oven. The central man says, [That goes crazy. Everyone's slamming, Yes, you missing Itoh, my God, okay.]",
+   "reason": "The transcript references \"everyone's slamming yes\" (chat agreeing), and visual chat includes a comment about \"Sabina cook book\". The response reacts to the chat’s excitement, implying a query about a cookbook (e.g., asking if Sabina will make one) triggered the chat’s \"yes\" spam and the verbal reaction.",
+   "humans": 3,
+   "grounding": "THEMATIC",
+   "n": 1,
+   "video": "static/videos/synth/synth001.mp4",
+   "poster": "static/posters/synth/synth001.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.5,
+   "bytes": 405248
+  },
+  {
+   "id": "synth002",
+   "query": "CHERRIQVQ: If ik where you live i will give you bobbin classes",
+   "response": "I don't think we live near each other.",
+   "caption": "A stream 'Starting Soon' screen displays chat messages, transitioning art (from a colored surreal figure to a sketch), and a voice says, [I don't think we live near each other.]",
+   "reason": "The transcript “i don't think we live near each other” directly responds to CHERRIQVQ’s chat message, which ties an offer (bobbin classes) to knowing the streamer’s location. The response addresses whether they live near, matching the location-focused query implied by the chat message.",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "n": 2,
+   "video": "static/videos/synth/synth002.mp4",
+   "poster": "static/posters/synth/synth002.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 4.67,
+   "bytes": 94406
+  },
+  {
+   "id": "synth003",
+   "query": "Did you have a stick before?",
+   "response": "Did you have before?a? StickOH?stickoharchie? I got my first sword.",
+   "caption": "A Minecraft gameplay scene (top) and two people (bottom left: a woman, a girl with blue headphones) are shown. The player breaks a lime bed, then switches to a wooden sword. The girl says, \"did you have before a stick oh Archie i got my first sword\".",
+   "reason": "The transcript’s opening phrase (\"did you have beforea stick\") suggests a question about prior equipment (a stick), and the response (\"i got my first sword\") addresses upgrading from a stick (implied) to a sword, matching the visual of a wooden sword in inventory.",
+   "humans": 0,
+   "grounding": "THEMATIC",
+   "n": 3,
+   "video": "static/videos/synth/synth003.mp4",
+   "poster": "static/posters/synth/synth003.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 4.42,
+   "bytes": 178931
+  },
+  {
+   "id": "synth004",
+   "query": "kostas15m: Joe when will there be more reacts",
+   "response": "I don't know, even though tomorrow and don't are react days, I don't know we'll figure it out. Grubby for the Sub even. Thank you for the three.",
+   "caption": "A male streamer (young man with blonde hair, gray tank top, gold chain, black headphones) sits in a room with a lava lamp, shelves, and decorations. He speaks into a microphone, saying, [I don't know, even though tomorrow and don't are react days, I don't know we'll figure it out. Grubby for the Sub even. Thank you for the three.]",
+   "reason": "The verbal response references 'react days' (tomorrow, Sunday) and uncertainty about plans, matching a query about future reaction content. The chat message 'kostas15m: Joe when will there be more reacts' aligns with this context, confirming it as the trigger.",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "n": 4,
+   "video": "static/videos/synth/synth004.mp4",
+   "poster": "static/posters/synth/synth004.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.54,
+   "bytes": 362403
+  },
+  {
+   "id": "synth005",
+   "query": "You bullied children and slandered Euina",
+   "response": "The same fucking person as well, who's literally bullied and harassed little children. The thing that you accuse me of doing, I've never slandered Euina.",
+   "caption": "The scene is in a Discord server (Parlo's Discord) voice channel 'Ораторы — 11', showing a grid of user avatars. A speaker (from the voice channel) says, [The same fucking person as well, who's literally bullied and harassed little children. The thing that you accuse me of doing, I've never slandered Euina.]",
+   "reason": "The response directly addresses accusations of bullying kids and slandering Euina (e.g., 'the thing that you accuse me of doing i've never slandered euina'), so the trigger is a comment accusing the speaker of these actions.",
+   "humans": 0,
+   "grounding": "THEMATIC",
+   "n": 5,
+   "video": "static/videos/synth/synth005.mp4",
+   "poster": "static/posters/synth/synth005.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.87,
+   "bytes": 124152
+  },
+  {
+   "id": "synth006",
+   "query": "Did someone compare you to a donkey?",
+   "response": "Sunnyit was crazy. Did someone compare me to a donkeyohoh?",
+   "caption": "A streamer (Leon Bratt) sits in a neon-lit room with musical gear, speaking into a microphone. He says, \"It was crazy, did someone compare me to a donkey? Oh, oh!\"",
+   "reason": "The speaker’s question 'did someone compare me to a donkey' directly responds to a query/comment about being compared to a donkey. The chat’s Brysett comment is about themselves, so the trigger is a separate comment (from an unnamed user) asking if LeonBratt was compared to a donkey, prompting his reaction.",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "n": 6,
+   "video": "static/videos/synth/synth006.mp4",
+   "poster": "static/posters/synth/synth006.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.0,
+   "bytes": 417774
+  },
+  {
+   "id": "synth007",
+   "query": "Village Chief: Don't stay here and keep deceiving us all",
+   "response": "Don't stay here and keep deceiving us all. Let's save some face for ever. <Unk>Village Chief. You don't believe me either.",
+   "caption": "A group converses outdoors in Hongxiang Village. A man in a gray jacket says [Don't stay here and keep deceiving us all. Let's save some face for everyone, okay?] A woman in white asks [Village Chief, you don't believe me either?]",
+   "reason": "The transcript’s flow (accusation 'don’t stay here and keep deceiving us all' followed by the woman’s question 'village chief you don’t believe me either?') implies the village chief (or a key accuser) told her to stop deceiving, prompting her to question his trust. Visual frames confirm a confrontation with the chief (older man) speaking, then the woman responding.",
+   "humans": 7,
+   "grounding": "DIRECT",
+   "n": 7,
+   "video": "static/videos/synth/synth007.mp4",
+   "poster": "static/posters/synth/synth007.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 10.72,
+   "bytes": 454579
+  },
+  {
+   "id": "synth008",
+   "query": "Are you clipping?",
+   "response": "",
+   "caption": "",
+   "reason": "The subject’s response 'I'm clipping' directly confirms or answers a question about whether they are clipping. This aligns with live stream chat dynamics where viewers often ask about actions like clipping, and the on-screen chat’s final message ('im clipping') suggests engagement around clipping. The response’s brevity and directness imply a yes/no-style query about clipping.",
+   "humans": 0,
+   "grounding": "DIRECT",
+   "n": 8,
+   "video": "static/videos/synth/synth008.mp4",
+   "poster": "static/posters/synth/synth008.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.0,
+   "bytes": 240206
+  },
+  {
+   "id": "synth009",
+   "query": "TalkingDavid: what do you think of clear glasses?",
+   "response": "",
+   "caption": "The video uses a static medium close-up shot to focus on a man with short dark hair, clear-framed glasses, and a purple hoodie, positioned in the foreground (right-aligned) against a plain beige wall. A bright light source (likely sunlight) on the left creates a lens flare, establishing a daytime indoor setting. As the man speaks [Yeah, I like the clear glasses. think it's a good look.], his mouth moves subtly in sync with the dialogue, accompanied by minor head shifts and neutral facial expressions that emphasize his casual tone. The camera maintains steady focus on his upper body and face, with the uncluttered background (beige wall, light flare) reinforcing the conversational atmosphere. Soft natural lighting illuminates his face, enhancing the relaxed, informal mood as he continues articulating his thoughts.",
+   "reason": "The subject’s response (“Yeah, I like the clear glasses...”) directly addresses an inquiry about their opinion on clear glasses. The on-screen chat from 'TalkingDavid' includes 'clear glasses', suggesting this user prompted the response with a question about the glasses.",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "n": 9,
+   "video": "static/videos/synth/synth009.mp4",
+   "poster": "static/posters/synth/synth009.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.87,
+   "bytes": 302829
+  },
+  {
+   "id": "synth010",
+   "query": "What are you gonna search for?",
+   "response": "Lookcheck. It's time for the deathall. My enemyall right? I'm gonna search for this shit.",
+   "caption": "A streamer (JayeoK) reacts to Soulja Boy’s ‘Vampire Gang’ music video (stage performance, cheering crowd) while navigating YouTube/Twitter. The streamer says, [Look, check! It's time for the death, all my enemy. All right, I'm gonna search for this shit.]",
+   "reason": "The transcript’s 'i'm gonna search for this shit' directly responds to a query about the speaker’s next search action. The visual of the search bar (related to the video’s topic) and the speaker’s intent to 'search for this shit' align with a question asking what they will search for.",
+   "humans": -1,
+   "grounding": "UNRELATED",
+   "n": 10,
+   "video": "static/videos/synth/synth010.mp4",
+   "poster": "static/posters/synth/synth010.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.78,
+   "bytes": 285824
+  },
+  {
+   "id": "synth011",
+   "query": "Matthew: It's been 43 minutes?",
+   "response": "",
+   "caption": "The video begins with a static black screen (medium shot) displaying 'Day 3 of Fall, Year 1' in a decorative banner at the top, and 'Dr Green has gone to bed.' in yellow text at the bottom left. The scene transitions to a starry night sky (dark purple gradient with scattered stars, soft ambient lighting) as a profit summary interface appears: initially showing 'Farming' (770G) and 'Foraging' (54G) in brown-framed boxes. The summary updates dynamically: 'Farming' becomes 1332G, 'Foraging' 100G, 'Fishing' (first 1820G, then 3439G), 'Mining' (0G), 'Other' (0G), and 'Total' (4871G) with a glowing effect. A cursor (brown arrow) clicks the 'OK' button (brown box with 'OK'), returning to a black screen with the same day banner. The day then advances to 'Day 4 of Fall, Year 1' (black screen, static camera), with 'Waiting for other players... (1/3)' (then '2/3') in white text at the bottom left, and finally 'Your progress has been saved.' in green text. Throughout the sequence, a voice speaks [Jesus Matthew said is 43 minutes it damn we're having], though the visual focus remains on the game’s daily transition (from Day 3 to 4) and financial summary against a starry night backdrop, with the camera remaining static and the mood calm, emphasizing the game’s cycle of days and progress tracking.",
+   "reason": "The transcript mentions “Matthew said” and “43 minutes,” paired with the video’s day-transition (implying time progression). The reactive tone (“damn we're having”) suggests the trigger was a comment about the 43-minute duration, likely from Matthew, prompting the streamer’s acknowledgment or reaction.",
+   "humans": 0,
+   "grounding": "UNRELATED",
+   "n": 11,
+   "video": "static/videos/synth/synth011.mp4",
+   "poster": "static/posters/synth/synth011.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 17.87,
+   "bytes": 259347
+  },
+  {
+   "id": "synth012",
+   "query": "AGENTCHYNA: Can you please show me again? Sorry I was trying to DM you",
+   "response": "You wouldn't tell bonnie, she can't know little dear. It's the same level.You'll be showing me against her. I was trying to DM YouOhnonoyeah totally.",
+   "caption": "A split - screen video shows a person with curly blonde hair, glasses, and headphones (left) in a room filled with books, and a close - up of an arm and a shirt (right). The person speaks: [You wouldn't tell bonnie, she can't know little dear. It's the same level.You'll be showing me against her. I was trying to DM YouOhnonoyeah totally.]",
+   "reason": "The on-screen chat message from AGENTCHYNA directly requests to 'show me again' (with a DM apology), and the verbal transcript’s response references showing and DM attempts, confirming this as the trigger.",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "n": 12,
+   "video": "static/videos/synth/synth012.mp4",
+   "poster": "static/posters/synth/synth012.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.58,
+   "bytes": 289107
+  },
+  {
+   "id": "synth013",
+   "query": "Is your cat old? What's her name?",
+   "response": "Isn't an old cat. Her name is isn't.",
+   "caption": "A woman in a gray shirt and pink bow headband stands in a bright home room (with white doors, a humidifier, and pet dishes). She speaks, [Isn't an old cat. Her name is isn't.]",
+   "reason": "The response clarifies the cat is not old and provides her name (Bella), implying the trigger was a query about the cat’s age and name. The phrasing aligns with a natural live chat question about a pet’s details.",
+   "humans": 1,
+   "grounding": "UNRELATED",
+   "n": 13,
+   "video": "static/videos/synth/synth013.mp4",
+   "poster": "static/posters/synth/synth013.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 5.46,
+   "bytes": 225671
+  },
+  {
+   "id": "synth014",
+   "query": "Smoke the bud",
+   "response": "Ohi'm not doing thatcan I smokewhat smokewhatthe Budyou smokesmoke only a little bit of the budhe.",
+   "caption": "In a bright modern kitchen with white cabinetry, a person in a black 'MORBIDLY A BEAST' t - shirt converses with a woman with long brown hair. The person says, [Oh, I'm not doing that. Can I smoke? What smoke? What the bud? You smoke? Smoke only a little bit of the bud, he]. Another person in a black Coca - Cola - themed shirt and a cap is also present in the kitchen.",
+   "reason": "The transcript starts with 'oh i'm not doing that' (a refusal to a request), followed by dialogue about smoking 'the bud'. This implies the trigger was a request to 'smoke the bud', prompting the refusal and subsequent discussion about smoking (including asking 'can i smoke' and clarifying 'what smoke what the bud').",
+   "humans": 4,
+   "grounding": "THEMATIC",
+   "n": 14,
+   "video": "static/videos/synth/synth014.mp4",
+   "poster": "static/posters/synth/synth014.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 17.58,
+   "bytes": 931246
+  },
+  {
+   "id": "synth015",
+   "query": "Do you sit down quickly?",
+   "response": "I'm gonna sit my chat knows I like to sit pretty quickly.YeAhit's behind Goodwill like gets all.",
+   "caption": "In a bright kitchen with white cabinets and a microwave, a woman with red - orange hair and glasses says [I'm gonna sit my chat knows I like to sit pretty quickly.YeAhit's behind Goodwill like gets all.]",
+   "reason": "The speaker’s response (“i'm gonna sit my chat knows i like to sit pretty quickly”) directly addresses a question about their sitting speed. The phrase confirms they sit “pretty quickly” and references chat’s awareness, implying the trigger was a query about how fast they sit down.",
+   "humans": 3,
+   "grounding": "UNRELATED",
+   "n": 15,
+   "video": "static/videos/synth/synth015.mp4",
+   "poster": "static/posters/synth/synth015.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.54,
+   "bytes": 355222
+  },
+  {
+   "id": "synth016",
+   "query": "I love these facts!",
+   "response": "Oh my God wait, I love these facts, too, you guys.",
+   "caption": "A woman (long black hair, pink pom - pom headband, pink shirt) in a streaming setup (face cam left) with scattered pink/white LEGO bricks (center) and a Hello Kitty set (right) says, [Oh my God wait, I love these facts, too, you guys.]",
+   "reason": "The streamer’s use of \"too\" in the transcript indicates agreement with a prior comment. The response (“i love these facts too”) implies a viewer (<Name>) previously expressed affection for “these facts” (e.g., trivia/info shared in chat), prompting the streamer to echo that enthusiasm.",
+   "humans": 0,
+   "grounding": "THEMATIC",
+   "n": 16,
+   "video": "static/videos/synth/synth016.mp4",
+   "poster": "static/posters/synth/synth016.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 4.96,
+   "bytes": 111913
+  },
+  {
+   "id": "synth017",
+   "query": "What's Burnsville?",
+   "response": "I got this in BurnsvilleWhat's Burnsvilleplace in burnsvillewhat's burnsvilleplace.",
+   "caption": "In a home kitchen, two young men converse. The man in a dark blue 'Burnsville North Carolina' shirt says, [I got this in Burnsville. What's Burnsville? Place in North Carolina. Oh].",
+   "reason": "The speaker’s response structure (repeating 'what's burnsville' then answering 'place in North Carolina') implies they are responding to a chat query asking for the definition or location of Burnsville. The repetition of 'what's burnsville' suggests it mirrors the viewer’s question.",
+   "humans": 2,
+   "grounding": "DIRECT",
+   "n": 17,
+   "video": "static/videos/synth/synth017.mp4",
+   "poster": "static/posters/synth/synth017.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 5.26,
+   "bytes": 247385
+  },
+  {
+   "id": "synth018",
+   "query": "delicioso?",
+   "response": "",
+   "caption": "In a cozy room with soft, warm lighting from a green table lamp on a side table, two people sit on a beige couch against a light - colored wall. The camera is static, capturing a medium shot with a shallow depth of field that keeps the subjects in sharp focus against the blurred background. The individual on the left wears a brown plaid button - up shirt and light gray sweatpants with black designs, while the individual on the right wears a black hoodie with white text and blue jeans. Initially, the left - side person holds a chopstick in their right hand, making a slight gesture, and the right - side person uses chopsticks to serve food from a white takeout container into a clear plate held in their left hand, focusing intently on the food. Then, the left - side person raises both arms, stretches, and places their hands behind their head, leaning back on the couch with their eyes closed, looking relaxed. After a short while, the left - side person lowers their arms, picks up a chopstick with their right hand, and gets ready to eat. During this sequence, one of the individuals (in line with the timing of mouth movement) speaks [delicioso?], asking about the taste of the food. The overall mood is casual and intimate, capturing a relaxed mealtime interaction between the two, with the static camera emphasizing the natural and unhurried flow of their actions.",
+   "reason": "The transcript ‘delicioso?’ is a clear, concise query (Spanish for ‘delicious?’) that logically triggers a response about the food’s taste. The visual of the individuals eating (handling food, focused on the meal) confirms the context of a viewer asking if the food is delicious.",
+   "humans": 2,
+   "grounding": "DIRECT",
+   "n": 18,
+   "video": "static/videos/synth/synth018.mp4",
+   "poster": "static/posters/synth/synth018.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 5.29,
+   "bytes": 192393
+  },
+  {
+   "id": "synth019",
+   "query": "Did you see that fast play? He vaporized the ball!",
+   "response": "Speaking of Fast, did you just see that Playyeahhe vaporized that ballthat fun should have?",
+   "caption": "In a radio studio (93.7 THE FAN), a man in a blue hoodie speaks into a microphone. The dialogue: \"Speaking of fast, did you just see that play? Yeah, he vaporized that ball. That fun should have...\"",
+   "reason": "The response directly addresses a 'fast' play and a 'vaporized' (hard-hit) ball, matching a viewer’s comment about a high-speed play/shot (likely golf, given the Srixon cap) where the ball was struck forcefully. The host/guest confirms seeing it and emphasizes the ball’s impact, aligning with the trigger’s focus on the play’s speed and ball’s trajectory.",
+   "humans": 2,
+   "grounding": "THEMATIC",
+   "n": 19,
+   "video": "static/videos/synth/synth019.mp4",
+   "poster": "static/posters/synth/synth019.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.54,
+   "bytes": 139758
+  },
+  {
+   "id": "synth020",
+   "query": "What are you experimenting with?",
+   "response": "I'm experimenting with a new setup instead of like walking around Andohthat's Coolyeahperfectgoing individually.",
+   "caption": "A woman with red hair in a black tight top sits at a table in a casual bar/cafe (with sushi-making tools, drinks, and a phone on the table). She says, [I'm experimenting with a new setup, instead of like walking around and... Oh, that's cool. Yeah, perfect. Going individually.]. The background includes a beverage fridge, TVs, and empty chairs.",
+   "reason": "The transcript’s focus on explaining a \"new setup\" (vs. walking around) implies the response is to a query about what the speaker is experimenting with. The live stream context (chat, interactive response) supports a viewer asking about the setup.",
+   "humans": 4,
+   "grounding": "UNRELATED",
+   "n": 20,
+   "video": "static/videos/synth/synth020.mp4",
+   "poster": "static/posters/synth/synth020.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.58,
+   "bytes": 640702
+  },
+  {
+   "id": "synth021",
+   "query": "Where can I buy them?",
+   "response": "Seven. I want to buy all of them. Where can I buy? Themboys are trash.",
+   "caption": "A woman with purple hair sits in front of a lit, decorated Christmas tree (with ornaments and a 'Me & You' heart sign). She handles a small object (likely jewelry) and speaks: 'Seven, I want to buy all of them. Where can I buy them? Boys are trash.'",
+   "reason": "The transcript contains 'where can i buy them' (a clear purchase-related query) and 'i want to buy all of them', implying the viewer is asking about buying the showcased jewelry (or similar items) the person is handling. The visual of the person showing the jewelry aligns with a query about purchasing it.",
+   "humans": 1,
+   "grounding": "DIRECT",
+   "n": 21,
+   "video": "static/videos/synth/synth021.mp4",
+   "poster": "static/posters/synth/synth021.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 7.67,
+   "bytes": 368784
+  },
+  {
+   "id": "synth022",
+   "query": "What about a wolf whistle?",
+   "response": "",
+   "caption": "The video unfolds in a brightly lit, modern laboratory-office space with concrete walls, glass partitions, and scientific equipment. Initially, a medium shot focuses on two men: a younger man (brown hair, dark pinstripe suit, white shirt, dark tie) and an older man (white hair, gray checkered suit, light blue shirt) wearing a black headset with circular earpieces. The older man adjusts the headset, then the camera shifts to a wider shot revealing a glass-walled office in the background, where a woman (black dress, glasses, curly hair) stands, gesturing (hand to mouth, mimicking a wolf whistle). The older man turns to look at her, and as he does, he speaks [oh most appropriate a wolf whistle. you mean um], his mouth moving in sync. The younger man listens, a slight smirk forming as he glances at the woman. The background features lab workers in white coats (one holding a clipboard) and office workers at desks (including a Black woman in a gray suit). The camera alternates between close-ups (showing the younger man’s amused expression, the older man’s expressive reaction) and medium shots, with a shallow depth of field blurring the busy, clinical background. The lighting is bright, with fluorescent overheads, creating a professional, slightly sterile atmosphere. The sequence concludes with the older man adjusting his headset again, the woman standing in the glass office, and both men directing their attention toward her, the older man’s speech [oh most appropriate a wolf whistle. you mean um] directly reacting to her wolf-whistle-like gesture.",
+   "reason": "The response starts with acknowledging a wolf whistle as 'most appropriate', implying the trigger was a query or suggestion about using a wolf whistle. The phrasing 'you mean um' suggests clarification after the trigger question.",
+   "humans": 8,
+   "grounding": "THEMATIC",
+   "n": 22,
+   "video": "static/videos/synth/synth022.mp4",
+   "poster": "static/posters/synth/synth022.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 12.56,
+   "bytes": 489739
+  },
+  {
+   "id": "synth023",
+   "query": "VILLAGEBIKE: or.....did you?",
+   "response": "",
+   "caption": "The video takes place in a futuristic Rocket League arena, lit with neon - orange and blue lights, featuring metallic structures and a hexagonal mesh wall. Initially, a pink ball is seen near the goal (first frame), then it splashes against the goal area (second, third frames) as a blue - team car labeled “YOU” (white with purple wheels) moves to intercept. The camera, in a third - person tracking shot, follows the car’s motion. As the action unfolds, the spoken dialogue [held as Sir hard right there I cuz was like oh __] plays, likely from a player reacting to the intense save attempt. A countdown (3, 2, 1, “GO!”) then appears (fourth to eighth frames), signaling the resumption of play. Immediately after, in - game chat messages appear: “GREYGOOSE: What a save!”, “VILLAGEBIKE: or......did you?”, “VILLAGEBIKE: What a save!”, “ARTURPET: What a save!”, “YOU: What a save!”, “BLUESUS: Nice shot!”, “YOU: thanks!”, and “VILLAGEBIKE: the meatus wont beatus itself”, capturing the team’s excitement and banter. The car then accelerates, with blue boost flames trailing, as it moves across the green - and - white arena floor, with the score tied at 1 - 1 and 3:28 remaining. The atmosphere is high - energy, with dynamic lighting and fast - paced gameplay, emphasizing the thrill of the save and the subsequent in - game communication.",
+   "reason": "The chat message 'or.....did you?' (from VILLAGEBIKE) follows praise for a save, and the ASR transcript’s speech seems to react to this doubt about whether the save was successful, aligning with a response to that specific query.",
+   "humans": 0,
+   "grounding": "THEMATIC",
+   "n": 23,
+   "video": "static/videos/synth/synth023.mp4",
+   "poster": "static/posters/synth/synth023.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 7.79,
+   "bytes": 600103
+  },
+  {
+   "id": "synth024",
+   "query": "You look like a puppet!",
+   "response": "",
+   "caption": "Set in a brightly lit indoor room (a live - streamer’s office) with medium - toned shelves holding plush toys (such as a blue teddy bear and a monkey plush), gold trophies, a yellow YouTube play button, a red “Fallout” case, and a yellow construction toy, a static medium shot captures a woman in a white t - shirt and denim overalls using a pink brush to apply lipstick to a seated person. The seated person is dressed in a black “K. Haring” hoodie and a dark Adidas beanie, and has white face paint with blue cheek smudges (evoking a Joker aesthetic, echoed by the Joker image in the top right corner). As the woman finishes the lipstick application, both break into [laughter]. The woman pulls back, leans slightly, and laughs (her mouth opens in amusement, and her hand, holding the brush, moves near her face). The seated person also laughs and gestures with their hand, their painted face now showing the newly applied red lipstick. The woman briefly touches her face with the brush (a playful gesture) before lowering it, and both continue to laugh. Later, the subtitle “¿Por qué te ríes?” appears, synchronizing with their amused interaction. Viewer chat (in the top left) scrolls with comments (e.g., “CALL CARREEE,” “YOU LOOK BONITA”), enhancing the stream - like atmosphere. The lighting is soft and even, creating a casual, humorous mood as they engage in playful banter, with the primary audio being [laughter] that is tied to their relaxed, laughing body language.",
+   "reason": "The laughter (ASR) and subsequent \"Why are you laughing?\" text imply a funny chat comment triggered it. The chat’s \"the puppet\" and humorous tone (\"JAJAJAJA\") suggest a comment comparing the made-up person to a puppet, causing laughter.",
+   "humans": 2,
+   "grounding": "DIRECT",
+   "n": 24,
+   "video": "static/videos/synth/synth024.mp4",
+   "poster": "static/posters/synth/synth024.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.08,
+   "bytes": 253708
+  }
+ ],
+ "bench": [
+  {
+   "id": "bench000",
+   "query": "I remember when that happened to you",
+   "caption": "A woman with light brown hair, wearing a blue knit sweater, applies makeup with a brush in a cozy room with framed artwork. She says, \"When it happened to me, I was actually doing my makeup on a video and tree snapped during video.It was lond.It was shocking.It was right out this window.Anyway.\".",
+   "split": "original_28",
+   "n": 0,
+   "video": "static/videos/bench/bench000.mp4",
+   "poster": "static/posters/bench/bench000.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 12.46,
+   "bytes": 566277
+  },
+  {
+   "id": "bench004",
+   "query": "For 40k?",
+   "caption": "A streamer builds a Gundam model at a desk with a laptop (stream interface) and instruction manual. The chat panel shows viewer messages. The streamer says, \"Not for 40k. For Gundam.For Gundam is what I'm curious about. 40K is pretty straight forward\", discussing model kit poses (Warhammer 40k vs. Gundam).",
+   "split": "original_28",
+   "n": 4,
+   "video": "static/videos/bench/bench004.mp4",
+   "poster": "static/posters/bench/bench004.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.14,
+   "bytes": 112999
+  },
+  {
+   "id": "bench008",
+   "query": "When do I trim my fig trees ? Spring or fall",
+   "caption": "A man sits in a carpeted room with beige walls, a white door, and a dark cabinet. He speaks: \"Ed Miller when do I trim my fig trees spring or fall you can prune your anytime after the first couple of frosts defoliate them.\"",
+   "split": "original_28",
+   "n": 8,
+   "video": "static/videos/bench/bench008.mp4",
+   "poster": "static/posters/bench/bench008.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 48.0,
+   "bytes": 892622
+  },
+  {
+   "id": "bench012",
+   "query": "I have seen your channel pop up a few times and I always stay for a while but I've never commented.",
+   "caption": "An elderly woman with gray hair, a red sweatshirt, and white gloves works on a craft project at a table with paint jars and a white mold. She holds a cup of blue-green glittery liquid and says, \"I've seen your channel pop up a few times and I always stay for while, but I've never commented. Well, I'm glad you're here, Dave..\"",
+   "split": "original_28",
+   "n": 12,
+   "video": "static/videos/bench/bench012.mp4",
+   "poster": "static/posters/bench/bench012.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 11.96,
+   "bytes": 345163
+  },
+  {
+   "id": "bench016",
+   "query": "I have 1.5k hours in this game I wish I could play it again for the first time",
+   "caption": "A scene from the game Baldur’s Gate 3 shows a dialogue with Philomeen (a blue - skinned humanoid) and a partially visible character in red. \"I have 1.5k hours in this game. wish could play it again for the first time. Yeah, I know. Same. Well, don't have as many hours, but yeah, same.\"the speaker says.",
+   "split": "original_28",
+   "n": 16,
+   "video": "static/videos/bench/bench016.mp4",
+   "poster": "static/posters/bench/bench016.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.54,
+   "bytes": 179140
+  },
+  {
+   "id": "bench020",
+   "query": "as an introvert, ur giving me all the energy I need for my social battery",
+   "caption": "A bearded man with dreadlocks, wearing a brown-and-white circular-patterned shirt, stands at a kitchen sink, speaks \"As a introvert, you're giving me all the energy I need for my social battery. Okay, know that's right. I'm gonna give it all to you.\", then laughs and gestures animatedly in a brightly lit kitchen with white cabinets, a mirror, and sink-side bottles.",
+   "split": "original_28",
+   "n": 20,
+   "video": "static/videos/bench/bench020.mp4",
+   "poster": "static/posters/bench/bench020.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 12.83,
+   "bytes": 842211
+  },
+  {
+   "id": "bench024",
+   "query": "my friend made a pintrest board of baby kittens and it's so cute!",
+   "caption": "In a bathroom with a forest - patterned shower curtain, a woman wearing a striped bow headband, gold under - eye masks, and a leopard - print robe speaks, [my friend made a Pinterest board of baby kittens, and it's so cute. Oh, that sounds cool. I love kittens. Kittens are so dorable.] A man in a gray robe is in the background, engaged in a task at the countertop.",
+   "split": "original_28",
+   "n": 24,
+   "video": "static/videos/bench/bench024.mp4",
+   "poster": "static/posters/bench/bench024.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 9.33,
+   "bytes": 622483
+  },
+  {
+   "id": "bench028",
+   "query": "josh from thru my lens did agreat video of bright angel trail",
+   "caption": "The video is a static medium shot of a man in an orange shirt, glasses, and a black watch, seated in a room with red walls adorned with a musical note/keyboard design, a “TIKI BAR” sign, an American flag, a lit globe, and multiple guitars (acoustic and one with blue lighting) in the background; a “FREE IN MY RV” poster with a desert/RV scene is left of him. The top frame displays “RV CHAT LIVE - Friday, October 10, 2025” and a timestamp progressing from 6:13:16 PM to 6:13:20 PM. Initially, a chat message from “Edna Krueger, aka, artistic travel” appears: [Stayed inside the Grand Canyon two years ago. My window looked out right there onto the canyon!! Beautiful!!! Awesome experience!], as the man rests his chin on his hands (likely speaking/reacting). By 6:13:20 PM, the chat updates to “Brenda Carrillo” saying [¡Saludos desde Tampa!], with the man’s posture shifting (hands moving from his chin). The room’s lighting mixes blue/warm tones, with a shallow depth of field blurring the background to focus on the man and chat. The camera remains fixed, capturing the live stream’s interactive chat and the man’s engagement.",
+   "split": "selected_72",
+   "n": 28,
+   "video": "static/videos/bench/bench028.mp4",
+   "poster": "static/posters/bench/bench028.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 4.62,
+   "bytes": 117662
+  },
+  {
+   "id": "bench032",
+   "query": "Rage Meter",
+   "caption": "A streamer (in an Overwatch beanie, headphones) reacts to an in - game 'DEFEAT' in Overwatch, then views a post - match hero lineup. The streamer says, [Wellwe lost have to teach the nurses. A new computer program Rage meter is like.]",
+   "split": "selected_72",
+   "n": 32,
+   "video": "static/videos/bench/bench032.mp4",
+   "poster": "static/posters/bench/bench032.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 14.46,
+   "bytes": 951938
+  },
+  {
+   "id": "bench036",
+   "query": "Hey ROT and panel @AppleMartiniNYC @Saturn V @SpinnerRackRick @Alice Freeman",
+   "caption": "A video call scene: A man in a purple shirt, black beanie, and glasses speaks from a cluttered collectibles-filled room. Three other participants (bearded man in 94 jersey, a man in a patterned shirt, an older man) appear in smaller windows. He says, [And like I said, Hello to miss Hailey, very coolyeah, you would have picked all right, you would have picked the.]",
+   "split": "selected_72",
+   "n": 36,
+   "video": "static/videos/bench/bench036.mp4",
+   "poster": "static/posters/bench/bench036.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 6.83,
+   "bytes": 231322
+  },
+  {
+   "id": "bench040",
+   "query": "That was good targeting",
+   "caption": "A streamer (man with a headset, in a room with posters) plays a game, showing a round complete (score 0–2) then hero selection (Psylocke). He speaks: [I don't do a single thing. Honestly.You'll need a top notch team to win this. One,You reminded me of what I should be. Doingmy mind is sharper.]",
+   "split": "selected_72",
+   "n": 40,
+   "video": "static/videos/bench/bench040.mp4",
+   "poster": "static/posters/bench/bench040.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.25,
+   "bytes": 411513
+  },
+  {
+   "id": "bench044",
+   "query": "GOOD HEAVENS! WHAT DID I MISS?",
+   "caption": "In a dim, medieval stone chamber, a pale elf in elaborate robes speaks, saying [Worthlessfollow. Just in time we're about to fight nearbeen my room.]",
+   "split": "selected_72",
+   "n": 44,
+   "video": "static/videos/bench/bench044.mp4",
+   "poster": "static/posters/bench/bench044.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 5.87,
+   "bytes": 259786
+  },
+  {
+   "id": "bench048",
+   "query": "Beautiful!",
+   "caption": "A handmade quilt with hexagonal flower patterns (shades of blue, gray, beige) is displayed on a tiled floor, surrounded by crafting tools (blue cutting mat, notebook, scissors, decorative jar). A voice praises the quilt, saying [Stunning. I love it well, donebeautiful, yes, and then.]",
+   "split": "selected_72",
+   "n": 48,
+   "video": "static/videos/bench/bench048.mp4",
+   "poster": "static/posters/bench/bench048.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.12,
+   "bytes": 138129
+  },
+  {
+   "id": "bench052",
+   "query": "do u like to run more in the hot or cold ?",
+   "caption": "A woman in a cozy indoor room (with a window, bed, and light-colored walls) wears a pink sweater and a gold statement necklace. She speaks to the camera, saying, [Oh, I definitely love to run when it's colder like I just run a lot better. A lot faster when it's Colder it's.]",
+   "split": "selected_72",
+   "n": 52,
+   "video": "static/videos/bench/bench052.mp4",
+   "poster": "static/posters/bench/bench052.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.71,
+   "bytes": 410294
+  },
+  {
+   "id": "bench056",
+   "query": "PC",
+   "caption": "A split - screen video: In the top - right, a person in a blue shirt (with text), wearing headphones, is in a room with Lego - filled shelves, speaking. The main frame shows hands assembling Lego using an instruction manual, with a keyboard and timer visible. The person says, [Where we can just play battlefront all day, but PC Gotcha, I'm guessing.]",
+   "split": "selected_72",
+   "n": 56,
+   "video": "static/videos/bench/bench056.mp4",
+   "poster": "static/posters/bench/bench056.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.08,
+   "bytes": 276830
+  },
+  {
+   "id": "bench060",
+   "query": "that book is stunning...",
+   "caption": "A man in a cluttered, well - lit workspace (filled with stationery, wall art, and shelves) holds a blue notebook with a floral design. He wears a white cap with a red 'OCEANS CALLING' patch and a brown shirt, saying [This is really cool. Everything about this aesthetic is on point. My goodness. Oh, I love that all right. Let's hope that the Square.]",
+   "split": "selected_72",
+   "n": 60,
+   "video": "static/videos/bench/bench060.mp4",
+   "poster": "static/posters/bench/bench060.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.46,
+   "bytes": 392741
+  },
+  {
+   "id": "bench064",
+   "query": "hi @Lady Death The Merciless",
+   "caption": "In a cluttered collectibles shop, a man in a purple shirt and beige shorts picks up a black t-shirt with a 'Sons of Arthritis' skeleton-on-motorcycle design. He speaks enthusiastically: [claims some arthritisha ha ha let's go with odd you got it ha ha we'll take arthritis].",
+   "split": "selected_72",
+   "n": 64,
+   "video": "static/videos/bench/bench064.mp4",
+   "poster": "static/posters/bench/bench064.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 12.17,
+   "bytes": 634667
+  },
+  {
+   "id": "bench068",
+   "query": "James I gut it private Parts earlir",
+   "caption": "In a well-lit, modern living room with white walls, a ceiling fan, vertical blinds on windows, and a black couch, a woman with long blonde hair, black glasses, a dark top, and a chain necklace methodically assembles a LEGO Disney 101 Dalmatians set. The static medium shot focuses on her at a light green table adorned with black bowls of LEGO pieces (one with white/brown parts, another with white/yellow parts), a partially built LEGO Dalmatian, the LEGO box (displaying the finished dog), and vinyl record covers (including “Lisa Lisa and Cult Jam” and another album) propped on the left, alongside a red toy guitar and red toy car. She begins by reaching into the middle black bowl, selecting a LEGO piece, then shifts her hand to the right black bowl (filled with white and yellow pieces), picks another piece, and continues attaching it to the LEGO dog. The room’s background reveals a tidy, sunlit space with natural light streaming through the window, a lamp, and organized decor. Temporally, she alternates between the bowls with fluid, careful movements, demonstrating a methodical building process as she focuses on the LEGO model, with the camera maintaining clear focus on her hands and the detailed table setup.",
+   "split": "selected_72",
+   "n": 68,
+   "video": "static/videos/bench/bench068.mp4",
+   "poster": "static/posters/bench/bench068.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.86,
+   "bytes": 219063
+  },
+  {
+   "id": "bench072",
+   "query": "I want Q to go far so bad he's so entertaining",
+   "caption": "A man in a light purple button - up shirt sits outdoors among palm trees and greenery. He speaks, saying, [Me seem so Chaoticyeahi'm actually a joy to be around. You know, the moments that you saw hide and seek and Apple bees, and all that's me.]",
+   "split": "selected_72",
+   "n": 72,
+   "video": "static/videos/bench/bench072.mp4",
+   "poster": "static/posters/bench/bench072.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.79,
+   "bytes": 493527
+  },
+  {
+   "id": "bench076",
+   "query": "Jeff Brewzos",
+   "caption": "In a bright, modern cafe with white cabinetry and a coffee grinder, a woman in a black t-shirt and light shorts handles a milk jug, while a man in a black t-shirt and cap works at a coffee machine. They converse, with the woman saying [someone liked our logo. Oh yeah, so they called you Jeff Bruce? Jeff Bruce? Anyway].",
+   "split": "selected_72",
+   "n": 76,
+   "video": "static/videos/bench/bench076.mp4",
+   "poster": "static/posters/bench/bench076.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 9.17,
+   "bytes": 404806
+  },
+  {
+   "id": "bench080",
+   "query": "Chinese Indonesian didn't integrate well in Indonesia. some tragedies happened many years ago...",
+   "caption": "A man and a woman stand under a blue tarp in a bright outdoor setting. The man, in a black t-shirt with “80’s Rita” text, adjusts the camera and speaks: [it did happen. that’s a different story. that one too much politic, not]. The woman looks at him and the surroundings.",
+   "split": "selected_72",
+   "n": 80,
+   "video": "static/videos/bench/bench080.mp4",
+   "poster": "static/posters/bench/bench080.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 17.58,
+   "bytes": 1025315
+  },
+  {
+   "id": "bench084",
+   "query": "NO BOUNTY WITH BLUE WRAPPER IS MILK CHOCOLATE",
+   "caption": "Two men (one bearded, one in plaid) speak in a studio setup with a background of hands unwrapping a yellow item. One says, [Before, yeah, what you sent it—there's, there, we've received milk chocolate before. No, I don't think we've received straight milk chocolate.]",
+   "split": "selected_72",
+   "n": 84,
+   "video": "static/videos/bench/bench084.mp4",
+   "poster": "static/posters/bench/bench084.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.33,
+   "bytes": 347473
+  },
+  {
+   "id": "bench088",
+   "query": "I like to dress comfortably have you tried flats",
+   "caption": "A woman with dark hair, wearing a black top with colorful feather patterns, speaks in a room with a beige wall and a framed leaf painting behind her. She says, [It's good to like learn like with customer service, though. I feel you know.]",
+   "split": "selected_72",
+   "n": 88,
+   "video": "static/videos/bench/bench088.mp4",
+   "poster": "static/posters/bench/bench088.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 25.83,
+   "bytes": 829152
+  },
+  {
+   "id": "bench092",
+   "query": "why are you guys talking about dongs",
+   "caption": "A man in a lived - in room (with a gaming chair, bed, and desk) speaks, saying [Why Why are we talking about dogs? I don't know.]",
+   "split": "selected_72",
+   "n": 92,
+   "video": "static/videos/bench/bench092.mp4",
+   "poster": "static/posters/bench/bench092.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 13.67,
+   "bytes": 359984
+  },
+  {
+   "id": "bench096",
+   "query": "this song is so good",
+   "caption": "A woman applies eyeshadow at a table with makeup palettes, in a room with a lamp and old TV. She says, [This is such a good, attractive Dummy's theme, my dummy.]",
+   "split": "selected_72",
+   "n": 96,
+   "video": "static/videos/bench/bench096.mp4",
+   "poster": "static/posters/bench/bench096.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 5.75,
+   "bytes": 184682
+  }
+ ],
+ "nav": [
+  {
+   "id": "nav001",
+   "query": "Is the street food still good?",
+   "response": "Still pretty good.",
+   "score": 1.619068,
+   "translation": 1.790126,
+   "branch": "reconstructed",
+   "n": 1,
+   "video": "static/videos/nav/nav001.mp4",
+   "poster": "static/posters/nav/nav001.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 7.75,
+   "bytes": 821100
+  },
+  {
+   "id": "nav002",
+   "query": "How many did you buy?",
+   "response": "I just buy one. Dang.",
+   "score": 1.276485,
+   "translation": 1.547761,
+   "branch": "reconstructed",
+   "n": 2,
+   "video": "static/videos/nav/nav002.mp4",
+   "poster": "static/posters/nav/nav002.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 14.75,
+   "bytes": 840566
+  },
+  {
+   "id": "nav003",
+   "query": "Can you do pickles?",
+   "response": "If I can.",
+   "score": 1.030702,
+   "translation": 1.379211,
+   "branch": "reconstructed",
+   "n": 3,
+   "video": "static/videos/nav/nav003.mp4",
+   "poster": "static/posters/nav/nav003.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 7.33,
+   "bytes": 734269
+  },
+  {
+   "id": "nav004",
+   "query": "Have you run into any scammers in Nepal?",
+   "response": "Have I ran into any scammers Nepal? Not really. Uh like maybe people trying",
+   "score": 0.926987,
+   "translation": 1.203896,
+   "branch": "reconstructed",
+   "n": 4,
+   "video": "static/videos/nav/nav004.mp4",
+   "poster": "static/posters/nav/nav004.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.83,
+   "bytes": 1705347
+  },
+  {
+   "id": "nav005",
+   "query": "",
+   "response": "",
+   "score": 0.925313,
+   "translation": 0.951891,
+   "branch": "real",
+   "n": 5,
+   "video": "static/videos/nav/nav005.mp4",
+   "poster": "static/posters/nav/nav005.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 12.46,
+   "bytes": 1505971
+  },
+  {
+   "id": "nav006",
+   "query": "Is she one of the best?",
+   "response": "Wait, really?",
+   "score": 0.812455,
+   "translation": 0.998899,
+   "branch": "reconstructed",
+   "n": 6,
+   "video": "static/videos/nav/nav006.mp4",
+   "poster": "static/posters/nav/nav006.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.54,
+   "bytes": 555090
+  },
+  {
+   "id": "nav007",
+   "query": "How did he get here so fast if he’s a slow driver?",
+   "response": "He I don't think he drives that fast. That's why know how got here. So, >> thought was pretty stuck.",
+   "score": 0.797451,
+   "translation": 1.085014,
+   "branch": "reconstructed",
+   "n": 7,
+   "video": "static/videos/nav/nav007.mp4",
+   "poster": "static/posters/nav/nav007.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 13.58,
+   "bytes": 864322
+  },
+  {
+   "id": "nav008",
+   "query": "ImTrapLord: why is he in toronto?",
+   "response": "guy gets to school here everybody hey greek i've watched your streams i go eh canada by the way to school here hey",
+   "score": 0.740381,
+   "translation": 0.865248,
+   "branch": "reconstructed",
+   "n": 8,
+   "video": "static/videos/nav/nav008.mp4",
+   "poster": "static/posters/nav/nav008.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 13.5,
+   "bytes": 918539
+  },
+  {
+   "id": "nav009",
+   "query": "Do that",
+   "response": "Hell. All right. Don't do that.",
+   "score": 0.705832,
+   "translation": 0.929287,
+   "branch": "reconstructed",
+   "n": 9,
+   "video": "static/videos/nav/nav009.mp4",
+   "poster": "static/posters/nav/nav009.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.17,
+   "bytes": 803432
+  },
+  {
+   "id": "nav010",
+   "query": "",
+   "response": "",
+   "score": 0.703045,
+   "translation": 1.055286,
+   "branch": "real",
+   "n": 10,
+   "video": "static/videos/nav/nav010.mp4",
+   "poster": "static/posters/nav/nav010.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 21.08,
+   "bytes": 1672162
+  },
+  {
+   "id": "nav011",
+   "query": "",
+   "response": "",
+   "score": 0.688105,
+   "translation": 0.805735,
+   "branch": "real",
+   "n": 11,
+   "video": "static/videos/nav/nav011.mp4",
+   "poster": "static/posters/nav/nav011.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 10.42,
+   "bytes": 2052246
+  },
+  {
+   "id": "nav012",
+   "query": "how did you spawn in that food",
+   "response": "You How do fade? I'mma show y'all today.",
+   "score": 0.680726,
+   "translation": 1.268035,
+   "branch": "reconstructed",
+   "n": 12,
+   "video": "static/videos/nav/nav012.mp4",
+   "poster": "static/posters/nav/nav012.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 11.08,
+   "bytes": 794774
+  },
+  {
+   "id": "nav013",
+   "query": "",
+   "response": "",
+   "score": 0.665711,
+   "translation": 1.145248,
+   "branch": "real",
+   "n": 13,
+   "video": "static/videos/nav/nav013.mp4",
+   "poster": "static/posters/nav/nav013.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 26.79,
+   "bytes": 2733409
+  },
+  {
+   "id": "nav014",
+   "query": "",
+   "response": "",
+   "score": 0.661484,
+   "translation": 0.981991,
+   "branch": "real",
+   "n": 14,
+   "video": "static/videos/nav/nav014.mp4",
+   "poster": "static/posters/nav/nav014.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 14.22,
+   "bytes": 944464
+  },
+  {
+   "id": "nav015",
+   "query": "",
+   "response": "",
+   "score": 0.631324,
+   "translation": 0.893796,
+   "branch": "real",
+   "n": 15,
+   "video": "static/videos/nav/nav015.mp4",
+   "poster": "static/posters/nav/nav015.jpg",
+   "w": 360,
+   "h": 640,
+   "dur": 6.96,
+   "bytes": 591472
+  },
+  {
+   "id": "nav016",
+   "query": "",
+   "response": "",
+   "score": 0.601662,
+   "translation": 0.872574,
+   "branch": "real",
+   "n": 16,
+   "video": "static/videos/nav/nav016.mp4",
+   "poster": "static/posters/nav/nav016.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 18.04,
+   "bytes": 1684190
+  },
+  {
+   "id": "nav017",
+   "query": "Jhepgz: he asked for u",
+   "response": "Oh, hell no.",
+   "score": 0.600928,
+   "translation": 0.76998,
+   "branch": "reconstructed",
+   "n": 17,
+   "video": "static/videos/nav/nav017.mp4",
+   "poster": "static/posters/nav/nav017.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 8.33,
+   "bytes": 643769
+  },
+  {
+   "id": "nav018",
+   "query": "",
+   "response": "",
+   "score": 0.548468,
+   "translation": 0.629876,
+   "branch": "real",
+   "n": 18,
+   "video": "static/videos/nav/nav018.mp4",
+   "poster": "static/posters/nav/nav018.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.04,
+   "bytes": 761296
+  },
+  {
+   "id": "nav019",
+   "query": "Pourquoi le sol était boueux ?",
+   "response": "| Ayoub : Parce que le sol était boueux cause de la pluie !",
+   "score": 0.534485,
+   "translation": 0.68766,
+   "branch": "reconstructed",
+   "n": 19,
+   "video": "static/videos/nav/nav019.mp4",
+   "poster": "static/posters/nav/nav019.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 9.02,
+   "bytes": 1686062
+  },
+  {
+   "id": "nav020",
+   "query": "What do the condoms sold in Tesco look like?",
+   "response": "You What do they look like?",
+   "score": 0.530376,
+   "translation": 0.880107,
+   "branch": "reconstructed",
+   "n": 20,
+   "video": "static/videos/nav/nav020.mp4",
+   "poster": "static/posters/nav/nav020.jpg",
+   "w": 640,
+   "h": 360,
+   "dur": 7.87,
+   "bytes": 775532
+  }
+ ],
+ "gen": [
+  {
+   "n": 0,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen000_gt.mp4",
+     "poster": "static/posters/gen/gen000_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 12.46
+    },
+    "pt": {
+     "video": "static/videos/gen/gen000_pt.mp4",
+     "poster": "static/posters/gen/gen000_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen000_ft.mp4",
+     "poster": "static/posters/gen/gen000_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "I remember when that happened to you",
+   "caption": "A woman with light brown hair, wearing a blue knit sweater, applies makeup with a brush in a cozy room with framed artwork. She says, \"When it happened to me, I was actually doing my makeup on a video and tree snapped during video.It was lond.It was shocking.It was right out this window.Anyway.\"."
+  },
+  {
+   "n": 1,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen001_gt.mp4",
+     "poster": "static/posters/gen/gen001_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 10.62
+    },
+    "pt": {
+     "video": "static/videos/gen/gen001_pt.mp4",
+     "poster": "static/posters/gen/gen001_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen001_ft.mp4",
+     "poster": "static/posters/gen/gen001_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "what is their lifespan?",
+   "caption": "A woman with long braided hair in a green top interacts with a fish tank in a room with pink curtains and a colorful bed, engaging with viewers (chat: [what is their lifespan?]) during a live stream, then reaches for a device on the tank’s table.She says,\"What is their lifespan? It's around four years or so. It depends on the species but most of them three to four years.\""
+  },
+  {
+   "n": 2,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen002_gt.mp4",
+     "poster": "static/posters/gen/gen002_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 13.96
+    },
+    "pt": {
+     "video": "static/videos/gen/gen002_pt.mp4",
+     "poster": "static/posters/gen/gen002_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen002_ft.mp4",
+     "poster": "static/posters/gen/gen002_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "do you have a pattern for the cardigan in the back?",
+   "caption": "A girl sits in a white chair in a well-lit craft room (with yarn storage, a green cardigan on a mannequin) holding a pink Stanley tumbler. She speaks: \"Jenna, I don't currently have a pattern ready for this cardigan in the back, but I'm working on it, working on it.\""
+  },
+  {
+   "n": 3,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen003_gt.mp4",
+     "poster": "static/posters/gen/gen003_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 12.08
+    },
+    "pt": {
+     "video": "static/videos/gen/gen003_pt.mp4",
+     "poster": "static/posters/gen/gen003_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen003_ft.mp4",
+     "poster": "static/posters/gen/gen003_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "what the hell is that",
+   "caption": "A Pokémon gameplay scene in a grassy field shows Primeape (a spiky white Pokémon) and a small dark Pokémon (likely Shroodle). A streamer in a purple-lit room says, [what the hell is that? That's a strudel]."
+  },
+  {
+   "n": 4,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen004_gt.mp4",
+     "poster": "static/posters/gen/gen004_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 6.14
+    },
+    "pt": {
+     "video": "static/videos/gen/gen004_pt.mp4",
+     "poster": "static/posters/gen/gen004_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen004_ft.mp4",
+     "poster": "static/posters/gen/gen004_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "For 40k?",
+   "caption": "A streamer builds a Gundam model at a desk with a laptop (stream interface) and instruction manual. The chat panel shows viewer messages. The streamer says, \"Not for 40k. For Gundam.For Gundam is what I'm curious about. 40K is pretty straight forward\", discussing model kit poses (Warhammer 40k vs. Gundam)."
+  },
+  {
+   "n": 5,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen005_gt.mp4",
+     "poster": "static/posters/gen/gen005_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 11.5
+    },
+    "pt": {
+     "video": "static/videos/gen/gen005_pt.mp4",
+     "poster": "static/posters/gen/gen005_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen005_ft.mp4",
+     "poster": "static/posters/gen/gen005_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "The modkit nightmare might as well be the new subtitle",
+   "caption": "A person wearing a black Mario Kart - styled cap, black shirt, and headphones sits in a room. They speak: \"the mod kit nightmare might as well be new subtitle. You know what actually, I will add,I will rename the stream to that\"."
+  },
+  {
+   "n": 6,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen006_gt.mp4",
+     "poster": "static/posters/gen/gen006_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 12.08
+    },
+    "pt": {
+     "video": "static/videos/gen/gen006_pt.mp4",
+     "poster": "static/posters/gen/gen006_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen006_ft.mp4",
+     "poster": "static/posters/gen/gen006_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "where's the remaining body",
+   "caption": "A woman with braided hair (wearing a blue sweatshirt, glasses) styles a mannequin’s hair (named Ashley) in a beige-walled room. She jokes, and says: \"Someone say, where's the rest of body? It's a mannequin. Just head. mannequin\"."
+  },
+  {
+   "n": 7,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen007_gt.mp4",
+     "poster": "static/posters/gen/gen007_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 12.67
+    },
+    "pt": {
+     "video": "static/videos/gen/gen007_pt.mp4",
+     "poster": "static/posters/gen/gen007_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen007_ft.mp4",
+     "poster": "static/posters/gen/gen007_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "is it cheating if i steam them?",
+   "caption": "A blonde woman in glasses and a beige sweater, in a room with a shelf of folded fabrics/mugs, speaks: \"oh Rose says is it cheating if I steam them. I don't think so, I don't think so.Um,I didn't think that is cheating.\", turning left and clasping hands."
+  },
+  {
+   "n": 8,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen008_gt.mp4",
+     "poster": "static/posters/gen/gen008_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 48.0
+    },
+    "pt": {
+     "video": "static/videos/gen/gen008_pt.mp4",
+     "poster": "static/posters/gen/gen008_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen008_ft.mp4",
+     "poster": "static/posters/gen/gen008_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "When do I trim my fig trees ? Spring or fall",
+   "caption": "A man sits in a carpeted room with beige walls, a white door, and a dark cabinet. He speaks: \"Ed Miller when do I trim my fig trees spring or fall you can prune your anytime after the first couple of frosts defoliate them.\""
+  },
+  {
+   "n": 9,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen009_gt.mp4",
+     "poster": "static/posters/gen/gen009_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 11.0
+    },
+    "pt": {
+     "video": "static/videos/gen/gen009_pt.mp4",
+     "poster": "static/posters/gen/gen009_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen009_ft.mp4",
+     "poster": "static/posters/gen/gen009_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "how do you multitask between reading the comments and building at the same time?",
+   "caption": "A man in a teal shirt with a mustache, gold ring, and tattooed forearm sits at a desk assembling LEGO pieces, speaking \"And yeah, how do you multitask between reading comments and building at the same time? Uh, just like years of experience.\" in a room with organized LEGO storage drawers and detailed LEGO models (castle, dragon, spaceship) in the background, under bright indoor lighting with a static medium shot."
+  },
+  {
+   "n": 10,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen010_gt.mp4",
+     "poster": "static/posters/gen/gen010_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 7.71
+    },
+    "pt": {
+     "video": "static/videos/gen/gen010_pt.mp4",
+     "poster": "static/posters/gen/gen010_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen010_ft.mp4",
+     "poster": "static/posters/gen/gen010_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "Keep it",
+   "caption": "A woman in a room with abstract wall art, wearing a beige blazer and white t - shirt, gestures and speaks: \"Bulma syas 'Keep it.' All right, Okay. y'all. I'mma keep it.I'mma keep it, because I do like the side profile.This is cute. Um,obviusly not with this outfit.Like, it kind of clashes.\""
+  },
+  {
+   "n": 11,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen011_gt.mp4",
+     "poster": "static/posters/gen/gen011_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 15.42
+    },
+    "pt": {
+     "video": "static/videos/gen/gen011_pt.mp4",
+     "poster": "static/posters/gen/gen011_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen011_ft.mp4",
+     "poster": "static/posters/gen/gen011_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "How did your date night go",
+   "caption": "A close - up of a hand holding a thumb with a long pink artificial nail; a brush applies a glossy coating to the nail. A person speaks, [how did my date night go. So funny you guys remember that, I thought no one even cared]"
+  },
+  {
+   "n": 12,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen012_gt.mp4",
+     "poster": "static/posters/gen/gen012_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 11.96
+    },
+    "pt": {
+     "video": "static/videos/gen/gen012_pt.mp4",
+     "poster": "static/posters/gen/gen012_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen012_ft.mp4",
+     "poster": "static/posters/gen/gen012_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "I have seen your channel pop up a few times and I always stay for a while but I've never commented.",
+   "caption": "An elderly woman with gray hair, a red sweatshirt, and white gloves works on a craft project at a table with paint jars and a white mold. She holds a cup of blue-green glittery liquid and says, \"I've seen your channel pop up a few times and I always stay for while, but I've never commented. Well, I'm glad you're here, Dave..\""
+  },
+  {
+   "n": 13,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen013_gt.mp4",
+     "poster": "static/posters/gen/gen013_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 9.33
+    },
+    "pt": {
+     "video": "static/videos/gen/gen013_pt.mp4",
+     "poster": "static/posters/gen/gen013_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen013_ft.mp4",
+     "poster": "static/posters/gen/gen013_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "No Thomas setup?",
+   "caption": "A well-organized desk setup (with a monitor, laptop, camera, etc.) is shown, with a small inset of a person (light hair, white shirt) speaking. The person says, \"Thomas did not submit his desk setup even though I asked him two times. I don't know why.\""
+  },
+  {
+   "n": 14,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen014_gt.mp4",
+     "poster": "static/posters/gen/gen014_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 11.0
+    },
+    "pt": {
+     "video": "static/videos/gen/gen014_pt.mp4",
+     "poster": "static/posters/gen/gen014_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen014_ft.mp4",
+     "poster": "static/posters/gen/gen014_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "where are you from sis ?",
+   "caption": "A woman with short dark dreadlocks in a light shirt speaks [Where you from, sis? I'm from Uganda.She is a Uganda!] in a static medium shot against a brown tiled wall."
+  },
+  {
+   "n": 15,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen015_gt.mp4",
+     "poster": "static/posters/gen/gen015_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 7.92
+    },
+    "pt": {
+     "video": "static/videos/gen/gen015_pt.mp4",
+     "poster": "static/posters/gen/gen015_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen015_ft.mp4",
+     "poster": "static/posters/gen/gen015_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "love how you've been so active on tiktok",
+   "caption": "A woman crochets a pink item in a vibrant, pink-themed workspace (filled with plush toys, a colorful keyboard, and shelves). In a small inset, she wears pink headphones, red glasses, and a pink top. She says, \"Love how you've been so active on Tik Tok. Thank you. I'm trying.I'm trying.\""
+  },
+  {
+   "n": 16,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen016_gt.mp4",
+     "poster": "static/posters/gen/gen016_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 10.54
+    },
+    "pt": {
+     "video": "static/videos/gen/gen016_pt.mp4",
+     "poster": "static/posters/gen/gen016_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen016_ft.mp4",
+     "poster": "static/posters/gen/gen016_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "I have 1.5k hours in this game I wish I could play it again for the first time",
+   "caption": "A scene from the game Baldur’s Gate 3 shows a dialogue with Philomeen (a blue - skinned humanoid) and a partially visible character in red. \"I have 1.5k hours in this game. wish could play it again for the first time. Yeah, I know. Same. Well, don't have as many hours, but yeah, same.\"the speaker says."
+  },
+  {
+   "n": 17,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen017_gt.mp4",
+     "poster": "static/posters/gen/gen017_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 8.62
+    },
+    "pt": {
+     "video": "static/videos/gen/gen017_pt.mp4",
+     "poster": "static/posters/gen/gen017_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen017_ft.mp4",
+     "poster": "static/posters/gen/gen017_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "oh man, I never went into the sve kitchens and checked for bougie kitchen gear :)",
+   "caption": "In the game Stardew Valley, a character in a black witch hat and pink outfit walks to Pierre’s General Store, enters, and interacts with Pierre. The speaker (in the webcam) says, [Never went into the SV kitchens and check for bougie kitchen gear. That'd be right up your alley.]"
+  },
+  {
+   "n": 18,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen018_gt.mp4",
+     "poster": "static/posters/gen/gen018_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 9.96
+    },
+    "pt": {
+     "video": "static/videos/gen/gen018_pt.mp4",
+     "poster": "static/posters/gen/gen018_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen018_ft.mp4",
+     "poster": "static/posters/gen/gen018_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "how long is this stream gonna last / ?",
+   "caption": "A man in a gray shirt sits at a desk with a RGB-lit PC, speaking into a microphone, saying, [This stream is going to be about five hours, six hours today, something like that.]."
+  },
+  {
+   "n": 19,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen019_gt.mp4",
+     "poster": "static/posters/gen/gen019_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 12.12
+    },
+    "pt": {
+     "video": "static/videos/gen/gen019_pt.mp4",
+     "poster": "static/posters/gen/gen019_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen019_ft.mp4",
+     "poster": "static/posters/gen/gen019_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "What cuisine do you miss most that you can’t get in Vietnam?",
+   "caption": "A man in a yellow shirt and black apron chops food in a neon - lit kitchen (with 'CK SK' signage). The speaker says,\"What cuisine you miss the most that can't get in Vietnam? I guess Mexican.\""
+  },
+  {
+   "n": 20,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen020_gt.mp4",
+     "poster": "static/posters/gen/gen020_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 12.83
+    },
+    "pt": {
+     "video": "static/videos/gen/gen020_pt.mp4",
+     "poster": "static/posters/gen/gen020_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen020_ft.mp4",
+     "poster": "static/posters/gen/gen020_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "as an introvert, ur giving me all the energy I need for my social battery",
+   "caption": "A bearded man with dreadlocks, wearing a brown-and-white circular-patterned shirt, stands at a kitchen sink, speaks \"As a introvert, you're giving me all the energy I need for my social battery. Okay, know that's right. I'm gonna give it all to you.\", then laughs and gestures animatedly in a brightly lit kitchen with white cabinets, a mirror, and sink-side bottles."
+  },
+  {
+   "n": 21,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen021_gt.mp4",
+     "poster": "static/posters/gen/gen021_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 13.0
+    },
+    "pt": {
+     "video": "static/videos/gen/gen021_pt.mp4",
+     "poster": "static/posters/gen/gen021_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen021_ft.mp4",
+     "poster": "static/posters/gen/gen021_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "Those are really cute. I get what you're saying about the buttons, but I'd probably still wear them lol",
+   "caption": "A woman stands in a cozy bedroom (with a bed, clothing rack, and light pink walls) holding a gray leopard-print top. She shows it to the camera and says, \"let's see. Those are really cute, you're saying about the buttons, I'd still wear them. Yeah, I mean me too. I'm definitely keeping the pants but I don't know about this because I am not a true neck girl.\""
+  },
+  {
+   "n": 22,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen022_gt.mp4",
+     "poster": "static/posters/gen/gen022_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 8.5
+    },
+    "pt": {
+     "video": "static/videos/gen/gen022_pt.mp4",
+     "poster": "static/posters/gen/gen022_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen022_ft.mp4",
+     "poster": "static/posters/gen/gen022_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "Yellow curry, not spicy. No cinnamon in the pumpkin soup, just a lot of veggies. I puree them",
+   "caption": "A woman with aluminum foil hair highlights (at a salon) rests her chin on her hands, wearing a black cape and pink sleeves. She speaks: [Yellow curry. Not spicy. No cinnamon. Thank god I hate Just veggies. You puree them. Very nice.]."
+  },
+  {
+   "n": 23,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen023_gt.mp4",
+     "poster": "static/posters/gen/gen023_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 8.92
+    },
+    "pt": {
+     "video": "static/videos/gen/gen023_pt.mp4",
+     "poster": "static/posters/gen/gen023_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen023_ft.mp4",
+     "poster": "static/posters/gen/gen023_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "How much time does it take from start to finish complete a model?",
+   "caption": "A hand holds a gray miniature warrior figurine (with spear and shield) on a black holder, with blurred paint bottles in the background. A picture - in - picture shows a person with a headset speaking: \"uh how much time does it take from start to finish complete a model kind of depends actually.Um, some models I can Like if if really have like an idea of what I'm doing .For example.\""
+  },
+  {
+   "n": 24,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen024_gt.mp4",
+     "poster": "static/posters/gen/gen024_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 9.33
+    },
+    "pt": {
+     "video": "static/videos/gen/gen024_pt.mp4",
+     "poster": "static/posters/gen/gen024_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen024_ft.mp4",
+     "poster": "static/posters/gen/gen024_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "my friend made a pintrest board of baby kittens and it's so cute!",
+   "caption": "In a bathroom with a forest - patterned shower curtain, a woman wearing a striped bow headband, gold under - eye masks, and a leopard - print robe speaks, [my friend made a Pinterest board of baby kittens, and it's so cute. Oh, that sounds cool. I love kittens. Kittens are so dorable.] A man in a gray robe is in the background, engaged in a task at the countertop."
+  },
+  {
+   "n": 25,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen025_gt.mp4",
+     "poster": "static/posters/gen/gen025_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 10.62
+    },
+    "pt": {
+     "video": "static/videos/gen/gen025_pt.mp4",
+     "poster": "static/posters/gen/gen025_pt.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen025_ft.mp4",
+     "poster": "static/posters/gen/gen025_ft.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "query": "Question: Does that Canadian wine have bilingual labeling?",
+   "caption": "A woman with pink - tipped hair, wearing a red hat with a maple leaf, white T - shirt, denim shorts, and purple slides, holds a wine glass while interacting with a laptop in a room with a black stool and a mirror, with [Ron question does the Canadian wine have bilingual labeling yes.Yes,ron you are right,.Oh,no,I am wrong.]."
+  },
+  {
+   "n": 26,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen026_gt.mp4",
+     "poster": "static/posters/gen/gen026_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 15.58
+    },
+    "pt": {
+     "video": "static/videos/gen/gen026_pt.mp4",
+     "poster": "static/posters/gen/gen026_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen026_ft.mp4",
+     "poster": "static/posters/gen/gen026_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "That Indian Red color is FIIIIREEEEE",
+   "caption": "A person with dark, glossy nail art threads beads onto a wire while crafting jewelry, saying [shyra says that Indian red color is fire I agree,so pretty right. Allright,drop it there.]. The scene is a close - up of hands with scattered beads (red, purple, metal rings) in the background."
+  },
+  {
+   "n": 27,
+   "clips": {
+    "gt": {
+     "video": "static/videos/gen/gen027_gt.mp4",
+     "poster": "static/posters/gen/gen027_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 12.96
+    },
+    "pt": {
+     "video": "static/videos/gen/gen027_pt.mp4",
+     "poster": "static/posters/gen/gen027_pt.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "ft": {
+     "video": "static/videos/gen/gen027_ft.mp4",
+     "poster": "static/posters/gen/gen027_ft.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "query": "How is your body pain after yesterday’s live stream Christine?",
+   "caption": "A woman with wavy blonde hair, wearing a black-and-white 'Hellfire Club' raglan shirt, stands in a kitchen (with wooden cabinets, a stainless steel fridge, and a gas stove). She holds a small black object, speaking: [How's your body pain after yet? I feel nothing.I feel nothing.]"
+  }
+ ],
+ "cf": [
+  {
+   "n": 2,
+   "clips": {
+    "gt": {
+     "video": "static/videos/cf/cf002_gt.mp4",
+     "poster": "static/posters/cf/cf002_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 13.96
+    },
+    "orig": {
+     "video": "static/videos/cf/cf002_orig.mp4",
+     "poster": "static/posters/cf/cf002_orig.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "cf": {
+     "video": "static/videos/cf/cf002_cf.mp4",
+     "poster": "static/posters/cf/cf002_cf.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "original_query": "do you have a pattern for the cardigan in the back?",
+   "switched_query": "I like your bottle",
+   "observed": "She remains seated in the craft room, holds and then sets aside a pink tumbler, gestures while answering, and continues handling the fabric in her lap. The green cardigan stays on the mannequin behind her.",
+   "target": "She thanks the viewer, raises the pink bottle directly in front of the camera, turns it slightly so its shape and decorations are visible, and then lowers it while smiling.",
+   "prompt": "A young woman with glasses and a blue tie-dye shirt sits in a white chair in a bright craft room, holding a pink bottle. She smiles and says, [Thank you! I really like it too.], then raises the bottle close to the camera, turns it to show the handle and decorations, and lowers it while nodding appreciatively.",
+   "rationale": "The compliment refers to the prominent pink bottle already in her hands, so a natural causal response is to thank the viewer and deliberately raise and rotate it for a close-up presentation."
+  },
+  {
+   "n": 19,
+   "clips": {
+    "gt": {
+     "video": "static/videos/cf/cf019_gt.mp4",
+     "poster": "static/posters/cf/cf019_gt.jpg",
+     "w": 640,
+     "h": 360,
+     "dur": 12.12
+    },
+    "orig": {
+     "video": "static/videos/cf/cf019_orig.mp4",
+     "poster": "static/posters/cf/cf019_orig.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    },
+    "cf": {
+     "video": "static/videos/cf/cf019_cf.mp4",
+     "poster": "static/posters/cf/cf019_cf.jpg",
+     "w": 640,
+     "h": 352,
+     "dur": 8.04
+    }
+   },
+   "original_query": "What cuisine do you miss most that you can’t get in Vietnam?",
+   "switched_query": "Can you show us how you flambé it?",
+   "observed": "The chef stays at the cutting board and continuously chops food while verbally answering the cuisine question. There is no stove interaction, pan movement, or visible flame.",
+   "target": "A visually unmistakable transition from static chopping to an active pan demonstration with a brief orange flame and controlled pan movement.",
+   "prompt": "A chef in a yellow shirt and black apron stops chopping in a neon-lit kitchen, sets down his knife, turns to the burner, and lifts a black skillet. A brief orange flame rises as he rocks the pan. He looks at the camera and says, [There we go—that's the flambé. Keep the pan moving.], while the flame fades.",
+   "rationale": "The original response is almost entirely repetitive chopping. A direct request to show a flambé supports a coherent kitchen action but demands different objects, body orientation, pan motion, and a salient visible flame."
+  },
+  {
+   "n": 25,
+   "clips": {
+    "gt": {
+     "video": "static/videos/cf/cf025_gt.mp4",
+     "poster": "static/posters/cf/cf025_gt.jpg",
+     "w": 360,
+     "h": 640,
+     "dur": 10.62
+    },
+    "orig": {
+     "video": "static/videos/cf/cf025_orig.mp4",
+     "poster": "static/posters/cf/cf025_orig.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    },
+    "cf": {
+     "video": "static/videos/cf/cf025_cf.mp4",
+     "poster": "static/posters/cf/cf025_cf.jpg",
+     "w": 352,
+     "h": 640,
+     "dur": 8.04
+    }
+   },
+   "original_query": "Question: Does that Canadian wine have bilingual labeling?",
+   "switched_query": "Can we see the whole Canada Day outfit? Step back and give us a full spin!",
+   "observed": "She remains near the laptop holding a wine glass, adjusts the brim of her red Canada hat, and reaches toward the laptop again. She does not model the outfit or rotate her body.",
+   "target": "A full-body fashion presentation in the portrait frame: set down the glass, step back, show the outfit, perform one complete turn, and finish in a pose.",
+   "prompt": "In a vertical full-body shot, a woman with pink-tipped hair wears a red maple-leaf hat, white T-shirt, denim shorts, and purple slides. She sets down her wine glass, steps back, points to her hat, and says, [Of course—here's the whole Canada Day look!]. She completes one slow spin, steps forward, and poses with one hand on her hip.",
+   "rationale": "The portrait framing already contains her full body and distinctive outfit, but the source action is limited to laptop interaction and a hat adjustment. The new query should directly cause stepping, a full rotation, outfit display, and a final pose."
+  }
+ ],
+ "_meta": {
+  "source": "https://huggingface.co/datasets/Holomorphica/InteracVid_Rebuttal",
+  "counts": {
+   "real": 24,
+   "synth": 24,
+   "bench": 25,
+   "nav": 20,
+   "gen": 28,
+   "cf": 3
+  },
+  "total_video_bytes": 95844004
+ }
+}
